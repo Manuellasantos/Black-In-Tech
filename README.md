@@ -85,7 +85,7 @@ O App BiT reúne essas informações em uma plataforma onde a empresa pode:
 
 ### Dashboard
 
-![Dashboard](docs/images/dashboard.JPG)
+![Dashboard](docs/images/dashboard.png)
 
 ### Publicar vaga
 
@@ -97,7 +97,7 @@ O App BiT reúne essas informações em uma plataforma onde a empresa pode:
 
 ### Insights ESG
 
-![Insights ESG](docs/images/insights.JPG)
+![Insights ESG](docs/images/insights.png)
 
 ### Versão mobile
 
