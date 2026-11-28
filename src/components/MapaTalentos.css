@@ -1,0 +1,85 @@
+.mapa-talentos {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.mapa-talentos svg {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+    background: #f4f6fa;
+    border-radius: 12px;
+}
+
+.mapa-ponto {
+    cursor: pointer;
+    outline: none;
+}
+
+.mapa-ponto .circulo {
+    fill: #001f5b;
+    fill-opacity: 0.7;
+    stroke: #ffffff;
+    stroke-width: 2;
+    transition: fill-opacity 0.15s;
+}
+
+.mapa-ponto .circulo.aproximado {
+    fill-opacity: 0.35;
+    stroke: #001f5b;
+    stroke-dasharray: 3 2;
+    stroke-width: 1.5;
+}
+
+.mapa-ponto.ativo .circulo,
+.mapa-ponto:focus-visible .circulo {
+    fill: #fcbb1a;
+    fill-opacity: 1;
+}
+
+.mapa-rotulo {
+    font-size: 12px;
+    font-weight: 600;
+    fill: #1f2937;
+    paint-order: stroke;
+    stroke: #f4f6fa;
+    stroke-width: 3px;
+    pointer-events: none;
+}
+
+.mapa-detalhe {
+    min-height: 92px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px 14px;
+    border-radius: 10px;
+    background: #f8fafc;
+    font-size: 14px;
+    color: #334155;
+}
+
+.mapa-detalhe strong {
+    font-size: 16px;
+    color: #061d42;
+}
+
+.mapa-municipio {
+    font-size: 13px;
+    color: #64748b;
+}
+
+.mapa-dica {
+    color: #64748b;
+    margin: auto 0;
+}
+
+.mapa-legenda {
+    margin: 0;
+    font-size: 12px;
+    color: #64748b;
+}

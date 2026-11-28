@@ -1,114 +1,45 @@
-import { FiActivity, FiAward, FiLayers, FiTrendingDown, FiTrendingUp, FiCompass, FiEye } from "react-icons/fi";
-import { ResponsiveContainer, LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip } from "recharts";
+import { FiActivity, FiLayers, FiCompass, FiEye, FiShield, FiNavigation, FiUsers } from "react-icons/fi";
+import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, CartesianGrid, Tooltip, LabelList } from "recharts";
 import Layout from "../components/Layout";
-import mapaBrasil from "../assets/mapa/brasil.svg";
+import MapaTalentos from "../components/MapaTalentos";
+import FontesDados from "../components/FontesDados";
+import dados from "../data/insights.json";
 import "./Insights.css";
+
+const numero = (v: number, casas = 1) =>
+    v.toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas });
+
 const Insights: React.FC = () => {
+    const { resumo, privacidade } = dados;
 
     const indicadores = [
         {
-            valor: "38%",
-            titulo: "Diversidade Atual",
-            variacao: "+12%",
-            descricao: "crescimento no último trimestre",
-            tendencia: "up",
+            valor: `${numero(resumo.distMediaKm)} km`,
+            titulo: "Deslocamento Médio",
+            descricao: "distância média por trajeto",
             cor: "azul"
         },
         {
-            valor: "87%",
-            titulo: "Bem-estar dos Colaboradores",
-            variacao: "-4%",
-            descricao: "queda no último trimestre",
-            tendencia: "down",
+            valor: `${numero(resumo.talentosDistantes / 1000, 0)} mil`,
+            titulo: "Talentos Distantes",
+            descricao: `${numero(resumo.pctTalentosDistantes)}% com trajeto médio acima de ${resumo.limiteKm} km`,
             cor: "escuro"
         },
         {
-            valor: "8",
-            titulo: "Contratações Inclusivas",
-            variacao: "+6%",
-            descricao: "crescimento no último trimestre",
-            tendencia: "up",
+            valor: `${numero(resumo.pctNegrosRegiao)}%`,
+            titulo: "População Negra",
+            descricao: "referência regional (Censo 2022)",
             cor: "verde-escuro"
         },
         {
-            valor: "5",
-            titulo: "Regiões com Talentos Disponíveis",
-            variacao: "",
-            descricao: "",
-            tendencia: "",
+            valor: `${numero(privacidade.cobertura, 0)}%`,
+            titulo: "Dados Anonimizados",
+            descricao: `k-anonimato com K = ${privacidade.k}`,
             cor: "amarelo"
         }
     ];
 
-    const metasESG = {
-        diversidadeAtual: 38,
-        metaAnual: 50,
-        progresso: 76
-    };
-
-    const evolucaoDiversidade = [
-        { mes: "Jan", diversidade: 12 },
-        { mes: "Fev", diversidade: 13 },
-        { mes: "Mar", diversidade: 13 },
-        { mes: "Abr", diversidade: 15 },
-        { mes: "Mai", diversidade: 17 },
-        { mes: "Jun", diversidade: 22 },
-        { mes: "Jul", diversidade: 23 },
-        { mes: "Ago", diversidade: 29 },
-        { mes: "Set", diversidade: 30 },
-        { mes: "Out", diversidade: 32 },
-        { mes: "Nov", diversidade: 35 },
-        { mes: "Dez", diversidade: 41 }
-    ]
-
-    const insights = [
-        "Crescimento de 12% na diversidade da equipe.",
-        "Maior concentração de talentos na região Sudeste.",
-        "Aumento das contratações inclusivas no último trimestre.",
-        "Meta ESG anual com 76% de progresso."
-    ];
-
-    const distribuicaoRegiao = [
-        {
-            regiao: "Sudeste",
-            percentual: 85
-        },
-        {
-            regiao: "Sul",
-            percentual: 60
-        },
-        {
-            regiao: "Nordeste",
-            percentual: 75
-        },
-        {
-            regiao: "Centro-Oeste",
-            percentual: 45
-        }
-    ];
-
-    const concentracaoTalentos = [
-        {
-            regiao: "Norte",
-            percentual: 5
-        },
-        {
-            regiao: "Nordeste",
-            percentual: 12
-        },
-        {
-            regiao: "Centro-Oeste",
-            percentual: 21
-        },
-        {
-            regiao: "Sudeste",
-            percentual: 47
-        },
-        {
-            regiao: "Sul",
-            percentual: 15
-        }
-    ];
+    const progressoK = Math.min(100, (privacidade.k / privacidade.kRecomendado) * 100);
 
     return (
         <Layout titulo="Insights ESG">
@@ -123,19 +54,11 @@ const Insights: React.FC = () => {
                         <h2>{item.valor}</h2>
                         <p>{item.titulo}</p>
 
-                        {item.variacao && (
+                        {item.descricao && (
                             <span className="indicador-tendencia">
-
-                                {item.tendencia === "up" ? (
-                                    <FiTrendingUp className="icone-positivo" />
-                                ) : (
-                                    <FiTrendingDown className="icone-negativo" />
-                                )}
-
                                 <span className="texto-tendencia">
-                                    {item.variacao} {item.descricao}
+                                    {item.descricao}
                                 </span>
-
                             </span>
                         )}
                     </div>
@@ -148,95 +71,160 @@ const Insights: React.FC = () => {
 
                     <div className="insight-card">
                         <h3 className="section-title">
-                            <FiAward className="section-icon" />
-                            Metas ESG
+                            <FiShield className="section-icon" />
+                            Governança de Dados (LGPD)
                         </h3>
 
                         <div className="meta-info">
                             <span className="meta-label">
-                                Diversidade:
+                                Privacidade (k-anonimato):
                             </span>
 
                             <span className="meta-valor">
-                                {metasESG.diversidadeAtual}% / {metasESG.metaAnual}%
+                                K = {privacidade.k} / meta K = {privacidade.kRecomendado}
                             </span>
                         </div>
 
                         <div className="progress-container">
-                            <div className="progress-bar">
+                            <div
+                                className="progress-bar"
+                                role="progressbar"
+                                aria-valuenow={privacidade.k}
+                                aria-valuemin={0}
+                                aria-valuemax={privacidade.kRecomendado}
+                            >
                                 <div
                                     className="progress-fill"
                                     style={{
-                                        width: `${metasESG.progresso}%`
+                                        width: `${progressoK}%`
                                     }}
                                 />
                             </div>
                         </div>
+
+                        <p className="meta-nota">
+                            {privacidade.paresAnonimos} de {privacidade.paresTotal} pares origem-destino
+                            atendem ao k-anonimato: nenhum grupo com menos de {privacidade.k} pessoas
+                            é exibido. Para produção, a recomendação é subir para K = {privacidade.kRecomendado}.
+                        </p>
                     </div>
 
                     <div className="insight-card">
                         <h3 className="section-title">
                             <FiActivity className="section-icon" />
-                            Evolução da Diversidade
+                            Distância dos Deslocamentos
                         </h3>
 
                         <div className="grafico-container">
                             <ResponsiveContainer width="100%" height={240}>
-                                <LineChart data={evolucaoDiversidade}>
-                                    <CartesianGrid strokeDasharray="3 3" />
-
-                                    <XAxis dataKey="mes" />
-
-                                    <YAxis />
-
+                                <BarChart
+                                    data={dados.distanciaDeslocamento}
+                                    margin={{ top: 24, right: 8, left: 8, bottom: 0 }}
+                                >
+                                    <CartesianGrid vertical={false} stroke="#E5E7EB" />
+                                    <XAxis
+                                        dataKey="faixa"
+                                        tickLine={false}
+                                        axisLine={{ stroke: "#CBD5E1" }}
+                                        tick={{ fill: "#475569", fontSize: 12 }}
+                                    />
+                                    <YAxis hide />
                                     <Tooltip
-                                        formatter={(value) => [`${value}%`, "Diversidade"]}
+                                        cursor={{ fill: "rgba(0, 31, 91, 0.06)" }}
+                                        formatter={(value, _name, props) => [
+                                            `${Number(value).toLocaleString("pt-BR")} viagens (${numero(props?.payload?.percentual)}%)`,
+                                            props?.payload?.faixa
+                                        ]}
                                     />
-
-                                    <Line
-                                        type="monotone"
-                                        dataKey="diversidade"
-                                        stroke="#FCBB1A"
-                                        strokeWidth={3}
-                                    />
-                                </LineChart>
+                                    <Bar dataKey="viagens" fill="#001F5B" radius={[4, 4, 0, 0]} maxBarSize={56}>
+                                        <LabelList
+                                            dataKey="percentual"
+                                            position="top"
+                                            formatter={(v) => `${numero(Number(v))}%`}
+                                            style={{ fill: "#334155", fontSize: 13, fontWeight: 600 }}
+                                        />
+                                    </Bar>
+                                </BarChart>
                             </ResponsiveContainer>
                         </div>
+                        <p className="meta-nota">
+                            {resumo.viagens.toLocaleString("pt-BR")} viagens entre regiões
+                            ({dados.fonte.periodo.split(" a ").map((d) => d.split("-").reverse().join("/")).join(" a ")}).
+                            Pares sem coordenada ficaram fora deste gráfico.
+                        </p>
                     </div>
 
                     <div className="insight-card">
                         <h3 className="section-title">
                             <FiLayers className="section-icon"/>
-                            Distribuição por Região
+                            Talentos por Município
                         </h3>
 
                         <div className="regioes-container">
 
-                            {distribuicaoRegiao.map((item, index) => (
+                            {dados.municipios.map((item) => (
                                 <div
-                                    key={index}
+                                    key={item.municipio}
                                     className="regiao-item"
                                 >
                                     <span className="regiao-nome">
-                                        {item.regiao}
+                                        {item.municipio}
                                     </span>
 
-                                    <div className="regiao-barra">
+                                    <div
+                                        className="regiao-barra"
+                                        title={`${numero(item.percentual)}% dos talentos · ${numero(item.pctPopulacao)}% da população (Censo 2022)`}
+                                    >
                                         <div
                                             className="regiao-preenchimento"
                                             style={{
                                                 width: `${item.percentual}%`
                                             }}
                                         />
+                                        <div
+                                            className="regiao-marcador"
+                                            style={{ left: `${item.pctPopulacao}%` }}
+                                        />
                                     </div>
 
                                     <span className="regiao-valor">
-                                        {item.percentual}%
+                                        {numero(item.percentual)}%
                                     </span>
                                 </div>
                             ))}
 
                         </div>
+                        <p className="meta-nota">
+                            <span className="legenda-marcador" /> Peso do município na população (Censo 2022).
+                            A amostra tem mais gente de Florianópolis do que a população real, então compare
+                            regiões com cautela.
+                        </p>
+                    </div>
+
+                    <div className="insight-card">
+                        <h3 className="section-title">
+                            <FiNavigation className="section-icon"/>
+                            Principais Rotas
+                        </h3>
+
+                        <table className="tabela-rotas">
+                            <thead>
+                                <tr>
+                                    <th>Rota</th>
+                                    <th>Viagens</th>
+                                    <th>Km</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                {dados.principaisRotas.map((rota) => (
+                                    <tr key={`${rota.origem}-${rota.destino}`}>
+                                        <td>{rota.origem} → {rota.destino}</td>
+                                        <td>{rota.viagens.toLocaleString("pt-BR")}</td>
+                                        <td>{numero(rota.distKm)}</td>
+                                    </tr>
+                                ))}
+                            </tbody>
+                        </table>
                     </div>
                 </div>
 
@@ -248,26 +236,38 @@ const Insights: React.FC = () => {
                                 Mapa de Concentração de Talentos
                             </h3>
 
-                            <div className="mapa-container">
-                                <div className="mapa-wrapper">
-                                    <img
-                                        src={mapaBrasil}
-                                        alt="Mapa do Brasil"
-                                        className="mapa-brasil"
-                                    />
-
-                                    {concentracaoTalentos.map((item) => (
-                                        <div
-                                            key={item.regiao}
-                                            className={`badge-regiao ${item.regiao.toLowerCase()}`}
-                                        >
-                                            {item.percentual}%
-                                        </div>
-                                    ))}
-                                </div>
-                            </div>
+                            <MapaTalentos regioes={dados.mapa} />
                         </div>
+                    </div>
 
+                    <div className="insight-card">
+                        <h3 className="section-title">
+                            <FiUsers className="section-icon"/>
+                            Referência de Diversidade
+                        </h3>
+
+                        <div className="regioes-container">
+                            {dados.diversidadeReferencia.map((item) => (
+                                <div key={item.grupo} className="regiao-item">
+                                    <span className="regiao-nome">{item.grupo}</span>
+                                    <div className="regiao-barra">
+                                        <div
+                                            className="regiao-preenchimento"
+                                            style={{ width: `${item.percentual}%` }}
+                                        />
+                                    </div>
+                                    <span className="regiao-valor">
+                                        {numero(item.percentual, item.percentual < 1 ? 2 : 1)}%
+                                    </span>
+                                </div>
+                            ))}
+                        </div>
+                        <p className="meta-nota">
+                            População dos 7 municípios no Censo 2022 (IBGE). Estimativa para o pool:
+                            cerca de {numero(dados.estimativaPool.negros / 1000, 0)} mil talentos negros
+                            ({numero(dados.estimativaPool.pctNegros)}%), supondo a mesma composição de cada
+                            município. Os dados de telefonia não trazem raça nem sexo.
+                        </p>
                     </div>
 
                     <div className="insight-card">
@@ -277,15 +277,20 @@ const Insights: React.FC = () => {
                         </h3>
 
                         <ul className="lista-insights">
-                            {insights.map((insight, index) => (
+                            {dados.insights.map((insight, index) => (
                                 <li key={index}>
-                                    {insight}
+                                    <span className={`insight-tipo tipo-${insight.tipo.split(" ")[0].toLowerCase()}`}>
+                                        {insight.tipo}
+                                    </span>{" "}
+                                    {insight.texto}
                                 </li>
                             ))}
                         </ul>
                     </div>
                 </div>
             </div>
+
+            <FontesDados />
 
         </Layout>
     );

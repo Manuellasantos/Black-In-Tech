@@ -1,0 +1,15 @@
+﻿dimensao,categoria,talentos,percentual,ic95_inferior,ic95_superior
+renda,Classe A,16127,8.1,,
+renda,Classe B,55879,27.9,,
+renda,Classe C,84179,42.1,,
+renda,Classe D,43815,21.9,,
+faixa_etaria,18-24,39989,20.0,,
+faixa_etaria,25-34,39947,20.0,,
+faixa_etaria,35-44,39814,19.9,,
+faixa_etaria,45-54,40300,20.1,,
+faixa_etaria,55+,39950,20.0,,
+mobilidade,Baixa,69725,34.9,,
+mobilidade,Moderada,90651,45.3,,
+mobilidade,Intensa,39624,19.8,,
+sem_aparelho_premium,Classes A/B,72006,64.8,64.45,65.15
+sem_aparelho_premium,Classes C/D,127994,89.9,89.77,90.1

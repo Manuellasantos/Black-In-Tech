@@ -1,0 +1,28 @@
+﻿regiao_id,regiao,municipio,lat,lon,talentos,pct_talentos,pct_renda_cd,dist_media_trajeto_km,coordenada_aproximada
+CBD_BEIRAMAR,Beira-Mar,Florianópolis,-27.58846,-48.54686,17919,9.0,63.8,9.2,0
+CENTRO_HISTORICO,Centro,Florianópolis,-27.60395,-48.54624,12841,6.4,63.6,8.4,0
+SAO_JOSE_CENTRO,São José Centro,São José,-27.609,-48.62332,12696,6.3,64.3,11.8,0
+TRINDADE,Trindade,Florianópolis,-27.59702,-48.52391,11809,5.9,64.7,9.3,0
+SAO_JOSE_BARREIROS,Barreiros,São José,-27.67336,-48.65669,9862,4.9,64.0,15.5,0
+COQUEIROS,Coqueiros,Florianópolis,-27.59412,-48.57157,9675,4.8,63.6,9.0,0
+PALHOCA_CENTRO,Palhoça Centro,Palhoça,-27.63746,-48.66679,8633,4.3,63.7,16.9,0
+SAO_JOSE_KOBRASOL,Kobrasol,São José,-27.59415,-48.6266,8594,4.3,63.9,12.8,0
+ESTREITO_CAPOEIRAS,Estreito/Capoeiras,Florianópolis,-27.59311,-48.59325,8593,4.3,63.2,10.2,0
+UFSC,UFSC,Florianópolis,-27.5936,-48.5541,8478,4.2,63.8,8.8,0
+RESIDENCIAL_NORTE,Residencial Norte,Florianópolis,-27.53788,-48.50784,7577,3.8,63.6,10.8,0
+CAMPECHE,Campeche,Florianópolis,-27.69309,-48.50306,7514,3.8,64.7,16.0,0
+SAO_JOSE_ROCADO,Roçado,São José,-27.56938,-48.64013,7492,3.7,64.5,,0
+LAGOA_CONCEICAO,Lagoa da Conceição,Florianópolis,-27.60379,-48.45738,6447,3.2,65.0,12.7,0
+BIGUACU_BR101_NORTE,Biguaçu,Biguaçu,-27.51672,-48.64595,6446,3.2,63.8,17.6,0
+PALHOCA_PEDRA_BRANCA,Pedra Branca,Palhoça,-27.63208,-48.69018,6369,3.2,64.4,17.8,0
+SC401_CORREDOR,Corredor SC-401,Florianópolis,-27.56881,-48.51655,6363,3.2,64.2,9.9,0
+INGLESES,Ingleses,Florianópolis,-27.44702,-48.39513,5403,2.7,63.7,22.5,0
+VIA_EXPRESSA_CORREDOR,Via Expressa,Florianópolis,-27.60927,-48.585,5396,2.7,63.1,10.4,0
+AEROPORTO_HLZ,Aeroporto,Florianópolis,-27.6891,-48.55135,5371,2.7,63.6,13.6,0
+CANASVIEIRAS,Canasvieiras,Florianópolis,-27.4326,-48.45997,5319,2.7,63.7,19.3,0
+PALHOCA_BR101_SUL,Palhoça BR-101 Sul,Palhoça,-27.705,-48.66,5249,2.6,63.7,,1
+JURERE,Jurerê,Florianópolis,-27.45101,-48.5071,4236,2.1,64.9,17.6,0
+NORTE_ILHA,Norte da Ilha,Florianópolis,-27.47762,-48.45976,4131,2.1,64.2,16.2,0
+SANTO_AMARO,Santo Amaro,Santo Amaro da Imperatriz,-27.688,-48.779,3236,1.6,65.2,,1
+GOV_CELSO_RAMOS,Gov. Celso Ramos,Governador Celso Ramos,-27.315,-48.559,2187,1.1,63.3,,1
+ANTONIO_CARLOS,Antônio Carlos,Antônio Carlos,-27.518,-48.766,2164,1.1,64.6,,1

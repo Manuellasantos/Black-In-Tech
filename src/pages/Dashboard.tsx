@@ -1,30 +1,36 @@
-import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip, Cell } from "recharts";
+import { ResponsiveContainer, BarChart, Bar, XAxis, YAxis, Tooltip, LabelList, CartesianGrid } from "recharts";
 import Layout from "../components/Layout";
 import "./Dashboard.css";
 import { FiBarChart2, FiBriefcase, FiChevronRight, FiClock, FiZap } from "react-icons/fi";
 import { HiOutlineLightBulb } from "react-icons/hi";
+import dados from "../data/insights.json";
+
+const numero = (v: number, casas = 1) =>
+    v.toLocaleString("pt-BR", { minimumFractionDigits: casas, maximumFractionDigits: casas });
 
 const Dashboard = () => {
+    const { resumo } = dados;
+
     const dashboard = {
         indicadores: [
             {
-                titulo: "Diversidade Atual",
-                valor: "38%",
+                titulo: "Talentos Mapeados",
+                valor: `${numero(resumo.talentos / 1000, 0)} mil`,
                 cor: "azul"
             },
             {
-                titulo: "Contratações",
-                valor: 12,
+                titulo: "Classes C e D",
+                valor: `${numero(resumo.pctRendaCD)}%`,
                 cor: "escuro"
             },
             {
-                titulo: "Vagas Abertas",
-                valor: 5,
+                titulo: "Moram Fora da Capital",
+                valor: `${numero(resumo.pctForaCapital)}%`,
                 cor: "verde-escuro"
             },
             {
-                titulo: "Talentos Compatíveis",
-                valor: 85,
+                titulo: "População Negra (Censo)",
+                valor: `${numero(resumo.pctNegrosRegiao)}%`,
                 cor: "amarelo"
             }
         ],
@@ -37,14 +43,7 @@ const Dashboard = () => {
             "Desenvolvedor Back-End"
         ],
 
-        diversidade: [
-            { categoria: "Mulheres", valor: 82 },
-            { categoria: "PCD", valor: 50 },
-            { categoria: "LGBT", valor: 75 },
-            { categoria: "Indígenas", valor: 40 },
-            { categoria: "Pretos", valor: 65 },
-            { categoria: "Outros", valor: 95 }
-        ],
+        renda: dados.renda,
 
         atividades: [
             "Nova vaga UX publicada",
@@ -53,12 +52,8 @@ const Dashboard = () => {
             "Perfil da empresa atualizado"
         ],
 
-        insightsRapidos: [
-            "Maior concentração de talentos no Sudeste",
-            "Mulheres representam 38% dos candidatos",
-            "Crescimento de 12% no matching este mês",
-            "Diversidade aumentou 5% no último trimestre"
-        ]
+        // Um destaque de cada eixo: diversidade, renda, deslocamento e inclusão digital
+        insightsRapidos: [0, 2, 3, 4].map((i) => dados.insights[i].texto)
     };
 
     return (
@@ -83,7 +78,7 @@ const Dashboard = () => {
                 <div className="dashboard-card">
                     <h3 className="section-title">
                         <FiBarChart2 className="section-icon" />
-                        Gráfico de Diversidade
+                        Talentos por Classe de Renda
                     </h3>
 
                     <div className="grafico-dashboard">
@@ -91,31 +86,41 @@ const Dashboard = () => {
                             width="100%"
                             height={240}
                         >
-                            <BarChart data={dashboard.diversidade}>
-                                <XAxis dataKey="categoria" hide />
+                            <BarChart data={dashboard.renda} margin={{ top: 24, right: 8, left: 8, bottom: 0 }}>
+                                <CartesianGrid vertical={false} stroke="#E5E7EB" />
+                                <XAxis
+                                    dataKey="classe"
+                                    tickLine={false}
+                                    axisLine={{ stroke: "#CBD5E1" }}
+                                    tick={{ fill: "#475569", fontSize: 13 }}
+                                />
                                 <YAxis hide />
                                 <Tooltip
-                                    formatter={(value, name, props) => [
-                                        `${value} candidatos`, 
-                                        props?.payload?.categoria
+                                    cursor={{ fill: "rgba(0, 31, 91, 0.06)" }}
+                                    formatter={(value, _name, props) => [
+                                        `${Number(value).toLocaleString("pt-BR")} talentos (${numero(props?.payload?.percentual)}%)`,
+                                        props?.payload?.classe
                                     ]}
                                 />
-
                                 <Bar
-                                    dataKey="valor"
+                                    dataKey="talentos"
+                                    fill="#001F5B"
                                     radius={[4, 4, 0, 0]}
+                                    maxBarSize={56}
                                 >
-                                    {/* Revisar Cell deprecated no futuro. */}
-                                    <Cell fill="#FCBB1A" />
-                                    <Cell fill="#171A23" />
-                                    <Cell fill="#6B8E00" />
-                                    <Cell fill="#001F5B" />
-                                    <Cell fill="#76AC6E" />
-                                    <Cell fill="#237568" />
+                                    <LabelList
+                                        dataKey="percentual"
+                                        position="top"
+                                        formatter={(v) => `${numero(Number(v))}%`}
+                                        style={{ fill: "#334155", fontSize: 13, fontWeight: 600 }}
+                                    />
                                 </Bar>
                             </BarChart>
                         </ResponsiveContainer>
                     </div>
+                    <p className="fonte-dados">
+                        Fonte: {dados.fonte.descricao}.
+                    </p>
                 </div>
 
                 <div className="dashboard-card">

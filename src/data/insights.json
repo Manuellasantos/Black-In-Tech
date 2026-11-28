@@ -1,0 +1,598 @@
+{
+  "fonte": {
+    "descricao": "Dados anonimizados do Hackathon Wongola 2026 e Censo 2022 (IBGE)",
+    "periodo": "2026-03-01 a 2026-03-15"
+  },
+  "resumo": {
+    "talentos": 200000,
+    "municipios": 7,
+    "regioes": 27,
+    "pctRendaCD": 64.0,
+    "pctForaCapital": 36.5,
+    "distMediaKm": 12.9,
+    "viagens": 3040468,
+    "pctViagensIntermunicipais": 37.1,
+    "pctViagensLongas": 36.9,
+    "talentosDistantes": 57913,
+    "pctTalentosDistantes": 29.0,
+    "limiteKm": 15,
+    "pctNegrosRegiao": 24.4,
+    "pctMulheresRegiao": 51.8,
+    "pctCDSemPremium": 89.9
+  },
+  "renda": [
+    {
+      "classe": "Classe A",
+      "talentos": 16127,
+      "percentual": 8.1
+    },
+    {
+      "classe": "Classe B",
+      "talentos": 55879,
+      "percentual": 27.9
+    },
+    {
+      "classe": "Classe C",
+      "talentos": 84179,
+      "percentual": 42.1
+    },
+    {
+      "classe": "Classe D",
+      "talentos": 43815,
+      "percentual": 21.9
+    }
+  ],
+  "municipios": [
+    {
+      "municipio": "Florianópolis",
+      "talentos": 127072,
+      "percentual": 63.5,
+      "pctPopulacao": 46.2,
+      "razao": 1.37,
+      "cobertura": 23.7,
+      "pctNegros": 23.0
+    },
+    {
+      "municipio": "São José",
+      "talentos": 38644,
+      "percentual": 19.3,
+      "pctPopulacao": 23.3,
+      "razao": 0.83,
+      "cobertura": 14.3,
+      "pctNegros": 25.9
+    },
+    {
+      "municipio": "Palhoça",
+      "talentos": 20251,
+      "percentual": 10.1,
+      "pctPopulacao": 19.2,
+      "razao": 0.53,
+      "cobertura": 9.1,
+      "pctNegros": 27.9
+    },
+    {
+      "municipio": "Biguaçu",
+      "talentos": 6446,
+      "percentual": 3.2,
+      "pctPopulacao": 6.6,
+      "razao": 0.48,
+      "cobertura": 8.4,
+      "pctNegros": 26.2
+    },
+    {
+      "municipio": "Santo Amaro da Imperatriz",
+      "talentos": 3236,
+      "percentual": 1.6,
+      "pctPopulacao": 2.3,
+      "razao": 0.7,
+      "cobertura": 11.9,
+      "pctNegros": 13.7
+    },
+    {
+      "municipio": "Governador Celso Ramos",
+      "talentos": 2187,
+      "percentual": 1.1,
+      "pctPopulacao": 1.5,
+      "razao": 0.73,
+      "cobertura": 12.9,
+      "pctNegros": 14.4
+    },
+    {
+      "municipio": "Antônio Carlos",
+      "talentos": 2164,
+      "percentual": 1.1,
+      "pctPopulacao": 1.0,
+      "razao": 1.1,
+      "cobertura": 19.3,
+      "pctNegros": 12.5
+    }
+  ],
+  "diversidadeReferencia": [
+    {
+      "grupo": "Mulheres",
+      "percentual": 51.8
+    },
+    {
+      "grupo": "Pessoas negras",
+      "percentual": 24.4
+    },
+    {
+      "grupo": "Pardas",
+      "percentual": 17.7
+    },
+    {
+      "grupo": "Pretas",
+      "percentual": 6.6
+    },
+    {
+      "grupo": "Indígenas",
+      "percentual": 0.22
+    }
+  ],
+  "estimativaPool": {
+    "negros": 47545,
+    "pctNegros": 23.8,
+    "mulheres": 103868,
+    "pctMulheres": 51.9,
+    "indigenas": 416
+  },
+  "distanciaDeslocamento": [
+    {
+      "faixa": "Até 5 km",
+      "viagens": 416398,
+      "percentual": 15.3
+    },
+    {
+      "faixa": "5–10 km",
+      "viagens": 718478,
+      "percentual": 26.5
+    },
+    {
+      "faixa": "10–20 km",
+      "viagens": 1055009,
+      "percentual": 38.9
+    },
+    {
+      "faixa": "20–30 km",
+      "viagens": 490930,
+      "percentual": 18.1
+    },
+    {
+      "faixa": "Mais de 30 km",
+      "viagens": 32272,
+      "percentual": 1.2
+    }
+  ],
+  "principaisRotas": [
+    {
+      "origem": "Estreito/Capoeiras",
+      "destino": "Beira-Mar",
+      "viagens": 28288,
+      "distKm": 3.7
+    },
+    {
+      "origem": "Beira-Mar",
+      "destino": "Estreito/Capoeiras",
+      "viagens": 28098,
+      "distKm": 3.7
+    },
+    {
+      "origem": "Beira-Mar",
+      "destino": "Corredor SC-401",
+      "viagens": 24631,
+      "distKm": 4.9
+    },
+    {
+      "origem": "Estreito/Capoeiras",
+      "destino": "Corredor SC-401",
+      "viagens": 24306,
+      "distKm": 7.3
+    },
+    {
+      "origem": "Corredor SC-401",
+      "destino": "Beira-Mar",
+      "viagens": 24097,
+      "distKm": 4.9
+    },
+    {
+      "origem": "Corredor SC-401",
+      "destino": "Estreito/Capoeiras",
+      "viagens": 23946,
+      "distKm": 7.3
+    }
+  ],
+  "polos": [
+    {
+      "cluster": "Beira-Mar",
+      "viagens": 262587,
+      "percentual": 8.6
+    },
+    {
+      "cluster": "Estreito/Capoeiras",
+      "viagens": 262213,
+      "percentual": 8.6
+    },
+    {
+      "cluster": "Corredor SC-401",
+      "viagens": 234118,
+      "percentual": 7.7
+    },
+    {
+      "cluster": "Kobrasol",
+      "viagens": 201307,
+      "percentual": 6.6
+    },
+    {
+      "cluster": "Campeche",
+      "viagens": 183853,
+      "percentual": 6.0
+    }
+  ],
+  "qualidade": {
+    "paresOdSemCoordenada": 44,
+    "viagensSemCoordenada": 327381
+  },
+  "privacidade": {
+    "k": 3,
+    "paresTotal": 506,
+    "paresAnonimos": 506,
+    "cobertura": 100.0,
+    "kRecomendado": 5
+  },
+  "mapa": [
+    {
+      "id": "CBD_BEIRAMAR",
+      "nome": "Beira-Mar",
+      "municipio": "Florianópolis",
+      "lat": -27.58846,
+      "lon": -48.54686,
+      "talentos": 17919,
+      "percentual": 9.0,
+      "pctRendaCD": 63.8,
+      "distMediaKm": 9.2,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "CENTRO_HISTORICO",
+      "nome": "Centro",
+      "municipio": "Florianópolis",
+      "lat": -27.60395,
+      "lon": -48.54624,
+      "talentos": 12841,
+      "percentual": 6.4,
+      "pctRendaCD": 63.6,
+      "distMediaKm": 8.4,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "SAO_JOSE_CENTRO",
+      "nome": "São José Centro",
+      "municipio": "São José",
+      "lat": -27.609,
+      "lon": -48.62332,
+      "talentos": 12696,
+      "percentual": 6.3,
+      "pctRendaCD": 64.3,
+      "distMediaKm": 11.8,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "TRINDADE",
+      "nome": "Trindade",
+      "municipio": "Florianópolis",
+      "lat": -27.59702,
+      "lon": -48.52391,
+      "talentos": 11809,
+      "percentual": 5.9,
+      "pctRendaCD": 64.7,
+      "distMediaKm": 9.3,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "SAO_JOSE_BARREIROS",
+      "nome": "Barreiros",
+      "municipio": "São José",
+      "lat": -27.67336,
+      "lon": -48.65669,
+      "talentos": 9862,
+      "percentual": 4.9,
+      "pctRendaCD": 64.0,
+      "distMediaKm": 15.5,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "COQUEIROS",
+      "nome": "Coqueiros",
+      "municipio": "Florianópolis",
+      "lat": -27.59412,
+      "lon": -48.57157,
+      "talentos": 9675,
+      "percentual": 4.8,
+      "pctRendaCD": 63.6,
+      "distMediaKm": 9.0,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "PALHOCA_CENTRO",
+      "nome": "Palhoça Centro",
+      "municipio": "Palhoça",
+      "lat": -27.63746,
+      "lon": -48.66679,
+      "talentos": 8633,
+      "percentual": 4.3,
+      "pctRendaCD": 63.7,
+      "distMediaKm": 16.9,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "SAO_JOSE_KOBRASOL",
+      "nome": "Kobrasol",
+      "municipio": "São José",
+      "lat": -27.59415,
+      "lon": -48.6266,
+      "talentos": 8594,
+      "percentual": 4.3,
+      "pctRendaCD": 63.9,
+      "distMediaKm": 12.8,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "ESTREITO_CAPOEIRAS",
+      "nome": "Estreito/Capoeiras",
+      "municipio": "Florianópolis",
+      "lat": -27.59311,
+      "lon": -48.59325,
+      "talentos": 8593,
+      "percentual": 4.3,
+      "pctRendaCD": 63.2,
+      "distMediaKm": 10.2,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "UFSC",
+      "nome": "UFSC",
+      "municipio": "Florianópolis",
+      "lat": -27.5936,
+      "lon": -48.5541,
+      "talentos": 8478,
+      "percentual": 4.2,
+      "pctRendaCD": 63.8,
+      "distMediaKm": 8.8,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "RESIDENCIAL_NORTE",
+      "nome": "Residencial Norte",
+      "municipio": "Florianópolis",
+      "lat": -27.53788,
+      "lon": -48.50784,
+      "talentos": 7577,
+      "percentual": 3.8,
+      "pctRendaCD": 63.6,
+      "distMediaKm": 10.8,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "CAMPECHE",
+      "nome": "Campeche",
+      "municipio": "Florianópolis",
+      "lat": -27.69309,
+      "lon": -48.50306,
+      "talentos": 7514,
+      "percentual": 3.8,
+      "pctRendaCD": 64.7,
+      "distMediaKm": 16.0,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "SAO_JOSE_ROCADO",
+      "nome": "Roçado",
+      "municipio": "São José",
+      "lat": -27.56938,
+      "lon": -48.64013,
+      "talentos": 7492,
+      "percentual": 3.7,
+      "pctRendaCD": 64.5,
+      "distMediaKm": null,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "LAGOA_CONCEICAO",
+      "nome": "Lagoa da Conceição",
+      "municipio": "Florianópolis",
+      "lat": -27.60379,
+      "lon": -48.45738,
+      "talentos": 6447,
+      "percentual": 3.2,
+      "pctRendaCD": 65.0,
+      "distMediaKm": 12.7,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "BIGUACU_BR101_NORTE",
+      "nome": "Biguaçu",
+      "municipio": "Biguaçu",
+      "lat": -27.51672,
+      "lon": -48.64595,
+      "talentos": 6446,
+      "percentual": 3.2,
+      "pctRendaCD": 63.8,
+      "distMediaKm": 17.6,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "PALHOCA_PEDRA_BRANCA",
+      "nome": "Pedra Branca",
+      "municipio": "Palhoça",
+      "lat": -27.63208,
+      "lon": -48.69018,
+      "talentos": 6369,
+      "percentual": 3.2,
+      "pctRendaCD": 64.4,
+      "distMediaKm": 17.8,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "SC401_CORREDOR",
+      "nome": "Corredor SC-401",
+      "municipio": "Florianópolis",
+      "lat": -27.56881,
+      "lon": -48.51655,
+      "talentos": 6363,
+      "percentual": 3.2,
+      "pctRendaCD": 64.2,
+      "distMediaKm": 9.9,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "INGLESES",
+      "nome": "Ingleses",
+      "municipio": "Florianópolis",
+      "lat": -27.44702,
+      "lon": -48.39513,
+      "talentos": 5403,
+      "percentual": 2.7,
+      "pctRendaCD": 63.7,
+      "distMediaKm": 22.5,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "VIA_EXPRESSA_CORREDOR",
+      "nome": "Via Expressa",
+      "municipio": "Florianópolis",
+      "lat": -27.60927,
+      "lon": -48.585,
+      "talentos": 5396,
+      "percentual": 2.7,
+      "pctRendaCD": 63.1,
+      "distMediaKm": 10.4,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "AEROPORTO_HLZ",
+      "nome": "Aeroporto",
+      "municipio": "Florianópolis",
+      "lat": -27.6891,
+      "lon": -48.55135,
+      "talentos": 5371,
+      "percentual": 2.7,
+      "pctRendaCD": 63.6,
+      "distMediaKm": 13.6,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "CANASVIEIRAS",
+      "nome": "Canasvieiras",
+      "municipio": "Florianópolis",
+      "lat": -27.4326,
+      "lon": -48.45997,
+      "talentos": 5319,
+      "percentual": 2.7,
+      "pctRendaCD": 63.7,
+      "distMediaKm": 19.3,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "PALHOCA_BR101_SUL",
+      "nome": "Palhoça BR-101 Sul",
+      "municipio": "Palhoça",
+      "lat": -27.705,
+      "lon": -48.66,
+      "talentos": 5249,
+      "percentual": 2.6,
+      "pctRendaCD": 63.7,
+      "distMediaKm": null,
+      "coordenadaAproximada": true
+    },
+    {
+      "id": "JURERE",
+      "nome": "Jurerê",
+      "municipio": "Florianópolis",
+      "lat": -27.45101,
+      "lon": -48.5071,
+      "talentos": 4236,
+      "percentual": 2.1,
+      "pctRendaCD": 64.9,
+      "distMediaKm": 17.6,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "NORTE_ILHA",
+      "nome": "Norte da Ilha",
+      "municipio": "Florianópolis",
+      "lat": -27.47762,
+      "lon": -48.45976,
+      "talentos": 4131,
+      "percentual": 2.1,
+      "pctRendaCD": 64.2,
+      "distMediaKm": 16.2,
+      "coordenadaAproximada": false
+    },
+    {
+      "id": "SANTO_AMARO",
+      "nome": "Santo Amaro",
+      "municipio": "Santo Amaro da Imperatriz",
+      "lat": -27.688,
+      "lon": -48.779,
+      "talentos": 3236,
+      "percentual": 1.6,
+      "pctRendaCD": 65.2,
+      "distMediaKm": null,
+      "coordenadaAproximada": true
+    },
+    {
+      "id": "GOV_CELSO_RAMOS",
+      "nome": "Gov. Celso Ramos",
+      "municipio": "Governador Celso Ramos",
+      "lat": -27.315,
+      "lon": -48.559,
+      "talentos": 2187,
+      "percentual": 1.1,
+      "pctRendaCD": 63.3,
+      "distMediaKm": null,
+      "coordenadaAproximada": true
+    },
+    {
+      "id": "ANTONIO_CARLOS",
+      "nome": "Antônio Carlos",
+      "municipio": "Antônio Carlos",
+      "lat": -27.518,
+      "lon": -48.766,
+      "talentos": 2164,
+      "percentual": 1.1,
+      "pctRendaCD": 64.6,
+      "distMediaKm": null,
+      "coordenadaAproximada": true
+    }
+  ],
+  "insights": [
+    {
+      "tipo": "Censo 2022",
+      "texto": "24,4% da população da Grande Florianópolis é negra (preta ou parda). Esse é o patamar mínimo de referência para a meta de contratação."
+    },
+    {
+      "tipo": "Estimativa",
+      "texto": "Pela composição de cada município, o pool deve ter cerca de 48 mil talentos negros (23,8%)."
+    },
+    {
+      "tipo": "Observado",
+      "texto": "64,0% dos talentos são das classes C e D (IC 95%: 63,8–64,2%). Auxílio-transporte amplia o alcance."
+    },
+    {
+      "tipo": "Estimativa",
+      "texto": "58 mil talentos (29,0%) moram em regiões com trajeto médio acima de 15 km. Vagas híbridas reduzem essa barreira."
+    },
+    {
+      "tipo": "Observado",
+      "texto": "89,9% dos talentos C/D não têm aparelho topo de linha (contra 64,8% nas classes A/B). O processo seletivo precisa rodar bem em celulares simples."
+    },
+    {
+      "tipo": "Observado",
+      "texto": "Quem sai de Ingleses percorre em média 22,5 km por trajeto; a rota mais usada é Estreito/Capoeiras → Beira-Mar (28.288 viagens)."
+    },
+    {
+      "tipo": "Limitação",
+      "texto": "A amostra sobre-representa Florianópolis (63,5% dos talentos contra 46,2% da população). Compare regiões com cautela."
+    }
+  ]
+}

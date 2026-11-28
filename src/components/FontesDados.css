@@ -1,0 +1,167 @@
+.fontes-card {
+    margin-bottom: 24px;
+}
+
+.fontes-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.fontes-topo .section-title {
+    margin-bottom: 0;
+}
+
+.fontes-baixar-tudo {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 10px;
+    background-color: #001f5b;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.15s;
+}
+
+.fontes-baixar-tudo:hover,
+.fontes-baixar-tudo:focus-visible {
+    background-color: #061d42;
+}
+
+.fontes-descricao {
+    margin: 12px 0 8px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #64748b;
+}
+
+.fontes-lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 24px;
+}
+
+.fontes-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.fontes-icone {
+    flex-shrink: 0;
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #f4f6fa;
+    color: #001f5b;
+    font-size: 18px;
+}
+
+.fontes-info {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.fontes-titulo {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 15px;
+    font-weight: 600;
+    color: #061d42;
+}
+
+.fontes-texto {
+    font-size: 13px;
+    line-height: 1.4;
+    color: #475569;
+}
+
+.fontes-meta {
+    font-size: 12px;
+    color: #94a3b8;
+    overflow-wrap: anywhere;
+}
+
+.fontes-origem {
+    padding: 1px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+.origem-ibge {
+    background-color: #dbeafe;
+    color: #001f5b;
+}
+
+.origem-hackathon {
+    background-color: #e7efd0;
+    color: #3f4c00;
+}
+
+.fontes-botao {
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+    color: #001f5b;
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: background-color 0.15s, border-color 0.15s;
+}
+
+.fontes-botao:hover,
+.fontes-botao:focus-visible {
+    background-color: #fcbb1a;
+    border-color: #fcbb1a;
+    color: #171a23;
+}
+
+@media (max-width: 1000px) {
+    .fontes-lista {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .fontes-icone {
+        display: none;
+    }
+
+    .fontes-botao span {
+        display: none;
+    }
+
+    .fontes-botao {
+        padding: 8px 10px;
+    }
+
+    .fontes-baixar-tudo {
+        width: 100%;
+        justify-content: center;
+    }
+}

@@ -1,0 +1,507 @@
+﻿regiao_origem,municipio_origem,regiao_destino,municipio_destino,intermunicipal,n_usuarios,n_viagens,dist_media_km,coordenada_valida
+Estreito/Capoeiras,Florianópolis,Beira-Mar,Florianópolis,0,24705,28288,3.738,1
+Beira-Mar,Florianópolis,Estreito/Capoeiras,Florianópolis,0,24495,28098,3.738,1
+Beira-Mar,Florianópolis,Corredor SC-401,Florianópolis,0,21770,24631,4.923,1
+Estreito/Capoeiras,Florianópolis,Corredor SC-401,Florianópolis,0,21541,24306,7.301,1
+Corredor SC-401,Florianópolis,Beira-Mar,Florianópolis,0,21359,24097,4.923,1
+Corredor SC-401,Florianópolis,Estreito/Capoeiras,Florianópolis,0,21376,23946,7.301,1
+Estreito/Capoeiras,Florianópolis,Kobrasol,São José,1,18784,20940,4.502,1
+Beira-Mar,Florianópolis,Kobrasol,São José,1,18520,20593,8.081,1
+Kobrasol,São José,Beira-Mar,Florianópolis,1,17907,19828,8.081,1
+Kobrasol,São José,Estreito/Capoeiras,Florianópolis,1,17662,19549,4.502,1
+Beira-Mar,Florianópolis,Campeche,Florianópolis,0,17064,18842,11.548,1
+Estreito/Capoeiras,Florianópolis,Campeche,Florianópolis,0,16916,18687,14.548,1
+Beira-Mar,Florianópolis,Trindade,Florianópolis,0,16917,18672,1.699,1
+Estreito/Capoeiras,Florianópolis,Trindade,Florianópolis,0,16858,18644,5.422,1
+Corredor SC-401,Florianópolis,Kobrasol,São José,1,16124,17760,11.705,1
+Trindade,Florianópolis,Beira-Mar,Florianópolis,0,15942,17583,1.699,1
+Campeche,Florianópolis,Estreito/Capoeiras,Florianópolis,0,15957,17522,14.548,1
+Trindade,Florianópolis,Estreito/Capoeiras,Florianópolis,0,15980,17482,5.422,1
+Campeche,Florianópolis,Beira-Mar,Florianópolis,0,15862,17438,11.548,1
+Kobrasol,São José,Corredor SC-401,Florianópolis,1,15886,17368,11.705,1
+Estreito/Capoeiras,Florianópolis,Norte da Ilha,Florianópolis,0,15356,16771,17.928,1
+Estreito/Capoeiras,Florianópolis,Lagoa da Conceição,Florianópolis,0,15198,16713,12.462,1
+Beira-Mar,Florianópolis,Lagoa da Conceição,Florianópolis,0,15292,16708,8.737,1
+Estreito/Capoeiras,Florianópolis,Ingleses,Florianópolis,0,15147,16638,25.309,1
+Beira-Mar,Florianópolis,Ingleses,Florianópolis,0,15170,16628,23.362,1
+Beira-Mar,Florianópolis,Roçado,São José,1,15194,16627,,0
+Beira-Mar,Florianópolis,Norte da Ilha,Florianópolis,0,15178,16624,16.063,1
+Estreito/Capoeiras,Florianópolis,Roçado,São José,1,14956,16417,,0
+Corredor SC-401,Florianópolis,Campeche,Florianópolis,0,14668,16048,13.859,1
+Corredor SC-401,Florianópolis,Trindade,Florianópolis,0,14430,15714,4.774,1
+Norte da Ilha,Florianópolis,Beira-Mar,Florianópolis,0,14359,15600,16.063,1
+Trindade,Florianópolis,Corredor SC-401,Florianópolis,0,14301,15578,4.774,1
+Campeche,Florianópolis,Corredor SC-401,Florianópolis,0,14274,15578,13.859,1
+Ingleses,Florianópolis,Beira-Mar,Florianópolis,0,14261,15496,23.362,1
+Norte da Ilha,Florianópolis,Estreito/Capoeiras,Florianópolis,0,14199,15486,17.928,1
+Ingleses,Florianópolis,Estreito/Capoeiras,Florianópolis,0,14260,15481,25.309,1
+Lagoa da Conceição,Florianópolis,Estreito/Capoeiras,Florianópolis,0,14225,15479,12.462,1
+Roçado,São José,Estreito/Capoeiras,Florianópolis,1,14252,15478,,0
+Roçado,São José,Beira-Mar,Florianópolis,1,14112,15310,,0
+Lagoa da Conceição,Florianópolis,Beira-Mar,Florianópolis,0,14026,15184,8.737,1
+Beira-Mar,Florianópolis,Residencial Norte,Florianópolis,0,13441,14584,7.592,1
+Corredor SC-401,Florianópolis,Norte da Ilha,Florianópolis,0,13309,14486,11.14,1
+Estreito/Capoeiras,Florianópolis,Aeroporto,Florianópolis,0,13377,14461,9.857,1
+Estreito/Capoeiras,Florianópolis,Residencial Norte,Florianópolis,0,13323,14443,9.817,1
+Beira-Mar,Florianópolis,Aeroporto,Florianópolis,0,13269,14428,8.296,1
+Corredor SC-401,Florianópolis,Ingleses,Florianópolis,0,13248,14328,18.449,1
+Corredor SC-401,Florianópolis,Lagoa da Conceição,Florianópolis,0,13111,14239,7.597,1
+Corredor SC-401,Florianópolis,Roçado,São José,1,13155,14235,,0
+Lagoa da Conceição,Florianópolis,Corredor SC-401,Florianópolis,0,12736,13735,7.597,1
+Norte da Ilha,Florianópolis,Corredor SC-401,Florianópolis,0,12601,13681,11.14,1
+Roçado,São José,Corredor SC-401,Florianópolis,1,12608,13612,,0
+Ingleses,Florianópolis,Corredor SC-401,Florianópolis,0,12628,13600,18.449,1
+Aeroporto,Florianópolis,Beira-Mar,Florianópolis,0,12419,13375,8.296,1
+Aeroporto,Florianópolis,Estreito/Capoeiras,Florianópolis,0,12364,13288,9.857,1
+Campeche,Florianópolis,Kobrasol,São José,1,12295,13279,17.54,1
+Residencial Norte,Florianópolis,Beira-Mar,Florianópolis,0,12300,13277,7.592,1
+Kobrasol,São José,Campeche,Florianópolis,1,12311,13276,17.54,1
+Residencial Norte,Florianópolis,Estreito/Capoeiras,Florianópolis,0,12281,13212,9.817,1
+Kobrasol,São José,Trindade,Florianópolis,1,12167,13123,9.681,1
+Trindade,Florianópolis,Kobrasol,São José,1,12113,13024,9.681,1
+Corredor SC-401,Florianópolis,Residencial Norte,Florianópolis,0,11473,12329,2.675,1
+Beira-Mar,Florianópolis,Jurerê,Florianópolis,0,11416,12282,17.916,1
+Corredor SC-401,Florianópolis,Aeroporto,Florianópolis,0,11393,12264,12.561,1
+Beira-Mar,Florianópolis,UFSC,Florianópolis,0,11399,12229,0.258,1
+Estreito/Capoeiras,Florianópolis,UFSC,Florianópolis,0,11413,12206,3.588,1
+Estreito/Capoeiras,Florianópolis,Jurerê,Florianópolis,0,11320,12126,18.469,1
+Trindade,Florianópolis,Campeche,Florianópolis,0,11191,11966,10.159,1
+Kobrasol,São José,Roçado,São José,0,11074,11872,,0
+Campeche,Florianópolis,Trindade,Florianópolis,0,11054,11820,10.159,1
+Kobrasol,São José,Lagoa da Conceição,Florianópolis,1,11050,11818,16.789,1
+Kobrasol,São José,Norte da Ilha,Florianópolis,1,11064,11796,21.874,1
+Norte da Ilha,Florianópolis,Kobrasol,São José,1,10958,11697,21.874,1
+Kobrasol,São José,Ingleses,Florianópolis,1,10932,11697,29.217,1
+Aeroporto,Florianópolis,Corredor SC-401,Florianópolis,0,10929,11662,12.561,1
+Residencial Norte,Florianópolis,Corredor SC-401,Florianópolis,0,10827,11605,2.675,1
+Lagoa da Conceição,Florianópolis,Kobrasol,São José,1,10742,11535,16.789,1
+Roçado,São José,Kobrasol,São José,0,10704,11512,,0
+Ingleses,Florianópolis,Kobrasol,São José,1,10641,11360,29.217,1
+UFSC,Florianópolis,Beira-Mar,Florianópolis,0,10520,11205,0.258,1
+Jurerê,Florianópolis,Beira-Mar,Florianópolis,0,10429,11128,17.916,1
+UFSC,Florianópolis,Estreito/Capoeiras,Florianópolis,0,10395,11084,3.588,1
+Jurerê,Florianópolis,Estreito/Capoeiras,Florianópolis,0,10379,11081,18.469,1
+Campeche,Florianópolis,Roçado,São José,1,10136,10796,,0
+Corredor SC-401,Florianópolis,UFSC,Florianópolis,0,10010,10651,5.175,1
+Trindade,Florianópolis,Ingleses,Florianópolis,0,9887,10554,22.883,1
+Lagoa da Conceição,Florianópolis,Trindade,Florianópolis,0,9918,10545,7.108,1
+Campeche,Florianópolis,Lagoa da Conceição,Florianópolis,0,9850,10536,8.569,1
+Campeche,Florianópolis,Norte da Ilha,Florianópolis,0,9879,10536,22.435,1
+Lagoa da Conceição,Florianópolis,Campeche,Florianópolis,0,9866,10528,8.569,1
+Corredor SC-401,Florianópolis,Jurerê,Florianópolis,0,9843,10503,13.461,1
+Trindade,Florianópolis,Norte da Ilha,Florianópolis,0,9853,10492,15.706,1
+Kobrasol,São José,Aeroporto,Florianópolis,1,9852,10479,11.679,1
+Trindade,Florianópolis,Roçado,São José,1,9833,10478,,0
+Norte da Ilha,Florianópolis,Trindade,Florianópolis,0,9792,10462,15.706,1
+Ingleses,Florianópolis,Campeche,Florianópolis,0,9736,10411,28.502,1
+Norte da Ilha,Florianópolis,Campeche,Florianópolis,0,9734,10404,22.435,1
+Roçado,São José,Trindade,Florianópolis,1,9734,10343,,0
+Kobrasol,São José,Residencial Norte,Florianópolis,1,9720,10324,14.104,1
+Trindade,Florianópolis,Lagoa da Conceição,Florianópolis,0,9681,10315,7.108,1
+Roçado,São José,Campeche,Florianópolis,1,9708,10314,,0
+Ingleses,Florianópolis,Trindade,Florianópolis,0,9683,10302,22.883,1
+Campeche,Florianópolis,Ingleses,Florianópolis,0,9674,10265,28.502,1
+Estreito/Capoeiras,Florianópolis,Biguaçu,Biguaçu,1,9441,10028,12.433,1
+Estreito/Capoeiras,Florianópolis,Via Expressa,Florianópolis,0,9424,9991,3.592,1
+Residencial Norte,Florianópolis,Kobrasol,São José,1,9299,9909,14.104,1
+Aeroporto,Florianópolis,Kobrasol,São José,1,9348,9879,11.679,1
+Beira-Mar,Florianópolis,Biguaçu,Biguaçu,1,9329,9865,15.36,1
+Beira-Mar,Florianópolis,Via Expressa,Florianópolis,0,9254,9861,4.174,1
+Jurerê,Florianópolis,Corredor SC-401,Florianópolis,0,9196,9754,13.461,1
+UFSC,Florianópolis,Corredor SC-401,Florianópolis,0,9147,9727,5.175,1
+Lagoa da Conceição,Florianópolis,Norte da Ilha,Florianópolis,0,8879,9406,13.934,1
+Norte da Ilha,Florianópolis,Lagoa da Conceição,Florianópolis,0,8856,9389,13.934,1
+Lagoa da Conceição,Florianópolis,Ingleses,Florianópolis,0,8823,9313,19.96,1
+Lagoa da Conceição,Florianópolis,Roçado,São José,1,8781,9309,,0
+Roçado,São José,Ingleses,Florianópolis,1,8776,9295,,0
+Ingleses,Florianópolis,Roçado,São José,1,8721,9260,,0
+Ingleses,Florianópolis,Norte da Ilha,Florianópolis,0,8783,9258,7.382,1
+Ingleses,Florianópolis,Lagoa da Conceição,Florianópolis,0,8722,9231,19.96,1
+Roçado,São José,Lagoa da Conceição,Florianópolis,1,8689,9220,,0
+Trindade,Florianópolis,Aeroporto,Florianópolis,0,8678,9220,7.803,1
+Campeche,Florianópolis,Aeroporto,Florianópolis,0,8673,9216,6.691,1
+Roçado,São José,Norte da Ilha,Florianópolis,1,8713,9193,,0
+Trindade,Florianópolis,Residencial Norte,Florianópolis,0,8672,9186,7.289,1
+Norte da Ilha,Florianópolis,Roçado,São José,1,8652,9151,,0
+Campeche,Florianópolis,Residencial Norte,Florianópolis,0,8643,9135,15.471,1
+Norte da Ilha,Florianópolis,Ingleses,Florianópolis,0,8597,9129,7.382,1
+Aeroporto,Florianópolis,Trindade,Florianópolis,0,8636,9116,7.803,1
+Aeroporto,Florianópolis,Campeche,Florianópolis,0,8592,9076,6.691,1
+Via Expressa,Florianópolis,Beira-Mar,Florianópolis,0,8548,9023,4.174,1
+Biguaçu,Biguaçu,Estreito/Capoeiras,Florianópolis,1,8507,8994,12.433,1
+Via Expressa,Florianópolis,Estreito/Capoeiras,Florianópolis,0,8495,8973,3.592,1
+Residencial Norte,Florianópolis,Campeche,Florianópolis,0,8416,8922,15.471,1
+Residencial Norte,Florianópolis,Trindade,Florianópolis,0,8422,8854,7.289,1
+Kobrasol,São José,UFSC,Florianópolis,1,8367,8827,7.886,1
+Biguaçu,Biguaçu,Beira-Mar,Florianópolis,1,8346,8812,15.36,1
+Kobrasol,São José,Jurerê,Florianópolis,1,8272,8772,21.48,1
+Corredor SC-401,Florianópolis,Via Expressa,Florianópolis,0,8118,8545,9.047,1
+Jurerê,Florianópolis,Kobrasol,São José,1,7982,8417,21.48,1
+Corredor SC-401,Florianópolis,Biguaçu,Biguaçu,1,7979,8392,15.321,1
+Norte da Ilha,Florianópolis,Residencial Norte,Florianópolis,0,7839,8243,8.476,1
+Roçado,São José,Aeroporto,Florianópolis,1,7801,8216,,0
+UFSC,Florianópolis,Kobrasol,São José,1,7753,8210,7.886,1
+Norte da Ilha,Florianópolis,Aeroporto,Florianópolis,0,7729,8159,23.19,1
+Ingleses,Florianópolis,Residencial Norte,Florianópolis,0,7755,8153,15.774,1
+Residencial Norte,Florianópolis,Lagoa da Conceição,Florianópolis,0,7686,8124,8.039,1
+Lagoa da Conceição,Florianópolis,Aeroporto,Florianópolis,0,7656,8112,11.211,1
+Residencial Norte,Florianópolis,Norte da Ilha,Florianópolis,0,7704,8099,8.476,1
+Roçado,São José,Residencial Norte,Florianópolis,1,7661,8089,,0
+Residencial Norte,Florianópolis,Roçado,São José,1,7669,8084,,0
+Aeroporto,Florianópolis,Ingleses,Florianópolis,0,7665,8064,30.122,1
+Aeroporto,Florianópolis,Roçado,São José,1,7615,8023,,0
+Lagoa da Conceição,Florianópolis,Residencial Norte,Florianópolis,0,7562,8018,8.039,1
+Residencial Norte,Florianópolis,Ingleses,Florianópolis,0,7579,7987,15.774,1
+Aeroporto,Florianópolis,Norte da Ilha,Florianópolis,0,7560,7955,23.19,1
+Aeroporto,Florianópolis,Lagoa da Conceição,Florianópolis,0,7566,7955,11.211,1
+Ingleses,Florianópolis,Aeroporto,Florianópolis,0,7537,7948,30.122,1
+Trindade,Florianópolis,Jurerê,Florianópolis,0,7499,7906,18.189,1
+Biguaçu,Biguaçu,Corredor SC-401,Florianópolis,1,7536,7887,15.321,1
+Via Expressa,Florianópolis,Corredor SC-401,Florianópolis,0,7356,7733,9.047,1
+Estreito/Capoeiras,Florianópolis,Canasvieiras,Florianópolis,0,7306,7733,21.381,1
+Campeche,Florianópolis,Jurerê,Florianópolis,0,7364,7726,26.76,1
+Trindade,Florianópolis,UFSC,Florianópolis,0,7310,7703,1.834,1
+Campeche,Florianópolis,UFSC,Florianópolis,0,7265,7609,11.53,1
+UFSC,Florianópolis,Campeche,Florianópolis,0,7210,7564,11.53,1
+Estreito/Capoeiras,Florianópolis,São José Centro,São José,1,7145,7514,4.069,1
+Jurerê,Florianópolis,Trindade,Florianópolis,0,7194,7508,18.189,1
+Beira-Mar,Florianópolis,São José Centro,São José,1,7106,7502,7.086,1
+UFSC,Florianópolis,Trindade,Florianópolis,0,7124,7459,1.834,1
+Beira-Mar,Florianópolis,Canasvieiras,Florianópolis,0,7012,7338,20.45,1
+Jurerê,Florianópolis,Campeche,Florianópolis,0,7001,7333,26.76,1
+Kobrasol,São José,Via Expressa,Florianópolis,1,6825,7131,5.657,1
+Kobrasol,São José,Biguaçu,Biguaçu,1,6791,7102,11.389,1
+Aeroporto,Florianópolis,Residencial Norte,Florianópolis,0,6666,6970,14.967,1
+Ingleses,Florianópolis,UFSC,Florianópolis,0,6624,6957,23.616,1
+Norte da Ilha,Florianópolis,Jurerê,Florianópolis,0,6651,6934,6.642,1
+Roçado,São José,UFSC,Florianópolis,1,6618,6903,,0
+Residencial Norte,Florianópolis,Aeroporto,Florianópolis,0,6615,6894,14.967,1
+Lagoa da Conceição,Florianópolis,UFSC,Florianópolis,0,6519,6855,8.914,1
+UFSC,Florianópolis,Norte da Ilha,Florianópolis,0,6560,6854,16.315,1
+Ingleses,Florianópolis,Jurerê,Florianópolis,0,6530,6835,10.377,1
+Roçado,São José,Jurerê,Florianópolis,1,6521,6823,,0
+Norte da Ilha,Florianópolis,UFSC,Florianópolis,0,6478,6785,16.315,1
+São José Centro,São José,Estreito/Capoeiras,Florianópolis,1,6454,6739,4.069,1
+Jurerê,Florianópolis,Lagoa da Conceição,Florianópolis,0,6413,6718,18.766,1
+Canasvieiras,Florianópolis,Beira-Mar,Florianópolis,0,6417,6716,20.45,1
+Lagoa da Conceição,Florianópolis,Jurerê,Florianópolis,0,6426,6710,18.766,1
+Jurerê,Florianópolis,Norte da Ilha,Florianópolis,0,6421,6702,6.642,1
+Jurerê,Florianópolis,Roçado,São José,1,6392,6702,,0
+Via Expressa,Florianópolis,Kobrasol,São José,1,6414,6698,5.657,1
+São José Centro,São José,Beira-Mar,Florianópolis,1,6388,6693,7.086,1
+UFSC,Florianópolis,Lagoa da Conceição,Florianópolis,0,6411,6687,8.914,1
+UFSC,Florianópolis,Roçado,São José,1,6358,6649,,0
+UFSC,Florianópolis,Ingleses,Florianópolis,0,6356,6645,23.616,1
+Canasvieiras,Florianópolis,Estreito/Capoeiras,Florianópolis,0,6322,6622,21.381,1
+Biguaçu,Biguaçu,Kobrasol,São José,1,6308,6567,11.389,1
+Corredor SC-401,Florianópolis,Canasvieiras,Florianópolis,0,6253,6543,15.74,1
+Corredor SC-401,Florianópolis,São José Centro,São José,1,6229,6532,11.316,1
+Jurerê,Florianópolis,Ingleses,Florianópolis,0,6176,6453,10.377,1
+Campeche,Florianópolis,Biguaçu,Biguaçu,1,6152,6405,26.844,1
+Campeche,Florianópolis,Via Expressa,Florianópolis,0,6092,6344,11.897,1
+Trindade,Florianópolis,Biguaçu,Biguaçu,1,6066,6309,16.918,1
+Trindade,Florianópolis,Via Expressa,Florianópolis,0,6009,6271,5.175,1
+Via Expressa,Florianópolis,Campeche,Florianópolis,0,5879,6146,11.897,1
+Biguaçu,Biguaçu,Campeche,Florianópolis,1,5808,6067,26.844,1
+Via Expressa,Florianópolis,Trindade,Florianópolis,0,5786,6040,5.175,1
+Canasvieiras,Florianópolis,Corredor SC-401,Florianópolis,0,5724,5983,15.74,1
+Biguaçu,Biguaçu,Trindade,Florianópolis,1,5682,5951,16.918,1
+São José Centro,São José,Corredor SC-401,Florianópolis,1,5685,5926,11.316,1
+Aeroporto,Florianópolis,UFSC,Florianópolis,0,5665,5910,8.134,1
+Residencial Norte,Florianópolis,Jurerê,Florianópolis,0,5656,5907,11.342,1
+Residencial Norte,Florianópolis,UFSC,Florianópolis,0,5665,5900,7.846,1
+UFSC,Florianópolis,Residencial Norte,Florianópolis,0,5643,5883,7.846,1
+UFSC,Florianópolis,Aeroporto,Florianópolis,0,5589,5828,8.134,1
+Aeroporto,Florianópolis,Jurerê,Florianópolis,0,5584,5821,25.991,1
+Jurerê,Florianópolis,Aeroporto,Florianópolis,0,5530,5759,25.991,1
+Jurerê,Florianópolis,Residencial Norte,Florianópolis,0,5481,5723,11.342,1
+Ingleses,Florianópolis,Via Expressa,Florianópolis,0,5433,5667,27.494,1
+Norte da Ilha,Florianópolis,Via Expressa,Florianópolis,0,5433,5646,20.164,1
+Lagoa da Conceição,Florianópolis,Biguaçu,Biguaçu,1,5423,5640,22.786,1
+Roçado,São José,Biguaçu,Biguaçu,1,5433,5635,,0
+Lagoa da Conceição,Florianópolis,Via Expressa,Florianópolis,0,5422,5618,11.941,1
+Roçado,São José,Via Expressa,Florianópolis,1,5398,5604,,0
+Via Expressa,Florianópolis,Lagoa da Conceição,Florianópolis,0,5289,5509,11.941,1
+Norte da Ilha,Florianópolis,Biguaçu,Biguaçu,1,5291,5509,20.29,1
+Biguaçu,Biguaçu,Lagoa da Conceição,Florianópolis,1,5262,5480,22.786,1
+Ingleses,Florianópolis,Biguaçu,Biguaçu,1,5271,5475,26.506,1
+Via Expressa,Florianópolis,Ingleses,Florianópolis,0,5213,5413,27.494,1
+Via Expressa,Florianópolis,Norte da Ilha,Florianópolis,0,5174,5381,20.164,1
+Biguaçu,Biguaçu,Norte da Ilha,Florianópolis,1,5157,5350,20.29,1
+Kobrasol,São José,São José Centro,São José,0,5146,5349,2.045,1
+Kobrasol,São José,Canasvieiras,Florianópolis,1,5113,5339,24.624,1
+Biguaçu,Biguaçu,Ingleses,Florianópolis,1,5125,5305,26.506,1
+Biguaçu,Biguaçu,Roçado,São José,1,5092,5303,,0
+Via Expressa,Florianópolis,Roçado,São José,1,5076,5303,,0
+Beira-Mar,Florianópolis,Pedra Branca,Palhoça,1,4947,5152,14.373,1
+Estreito/Capoeiras,Florianópolis,Pedra Branca,Palhoça,1,4949,5120,11.134,1
+UFSC,Florianópolis,Jurerê,Florianópolis,0,4808,4978,18.13,1
+Campeche,Florianópolis,São José Centro,São José,1,4783,4974,15.664,1
+São José Centro,São José,Kobrasol,São José,0,4737,4910,2.045,1
+Canasvieiras,Florianópolis,Kobrasol,São José,1,4715,4894,24.624,1
+Jurerê,Florianópolis,UFSC,Florianópolis,0,4715,4892,18.13,1
+Campeche,Florianópolis,Canasvieiras,Florianópolis,0,4708,4891,28.372,1
+Residencial Norte,Florianópolis,Biguaçu,Biguaçu,1,4662,4854,16.154,1
+Biguaçu,Biguaçu,Aeroporto,Florianópolis,1,4617,4790,22.18,1
+Aeroporto,Florianópolis,Biguaçu,Biguaçu,1,4620,4788,22.18,1
+Via Expressa,Florianópolis,Residencial Norte,Florianópolis,0,4607,4778,11.721,1
+Trindade,Florianópolis,São José Centro,São José,1,4575,4774,8.532,1
+Via Expressa,Florianópolis,Aeroporto,Florianópolis,0,4584,4765,6.44,1
+Aeroporto,Florianópolis,Via Expressa,Florianópolis,0,4603,4764,6.44,1
+Biguaçu,Biguaçu,Residencial Norte,Florianópolis,1,4587,4760,16.154,1
+Residencial Norte,Florianópolis,Via Expressa,Florianópolis,0,4588,4743,11.721,1
+Trindade,Florianópolis,Canasvieiras,Florianópolis,0,4543,4723,20.514,1
+Pedra Branca,Palhoça,Estreito/Capoeiras,Florianópolis,1,4437,4600,11.134,1
+São José Centro,São José,Trindade,Florianópolis,1,4433,4586,8.532,1
+Canasvieiras,Florianópolis,Campeche,Florianópolis,0,4428,4548,28.372,1
+São José Centro,São José,Campeche,Florianópolis,1,4380,4536,15.664,1
+Canasvieiras,Florianópolis,Trindade,Florianópolis,0,4315,4457,20.514,1
+Pedra Branca,Palhoça,Beira-Mar,Florianópolis,1,4304,4447,14.373,1
+Lagoa da Conceição,Florianópolis,São José Centro,São José,1,4239,4393,15.578,1
+Corredor SC-401,Florianópolis,Pedra Branca,Palhoça,1,4192,4344,18.427,1
+Ingleses,Florianópolis,Canasvieiras,Florianópolis,0,4214,4342,7.485,1
+Ingleses,Florianópolis,São José Centro,São José,1,4124,4269,29.364,1
+Lagoa da Conceição,Florianópolis,Canasvieiras,Florianópolis,0,4085,4225,20.039,1
+Roçado,São José,São José Centro,São José,0,4071,4223,,0
+Roçado,São José,Canasvieiras,Florianópolis,1,4095,4214,,0
+Norte da Ilha,Florianópolis,Canasvieiras,Florianópolis,0,4045,4174,6.426,1
+Norte da Ilha,Florianópolis,São José Centro,São José,1,3989,4133,21.984,1
+Jurerê,Florianópolis,Via Expressa,Florianópolis,0,3948,4070,21.513,1
+Canasvieiras,Florianópolis,Ingleses,Florianópolis,0,3930,4065,7.485,1
+São José Centro,São José,Roçado,São José,0,3913,4043,,0
+Canasvieiras,Florianópolis,Norte da Ilha,Florianópolis,0,3915,4036,6.426,1
+UFSC,Florianópolis,Via Expressa,Florianópolis,0,3901,4036,3.916,1
+São José Centro,São José,Ingleses,Florianópolis,1,3908,4032,29.364,1
+Canasvieiras,Florianópolis,Roçado,São José,1,3898,4022,,0
+UFSC,Florianópolis,Biguaçu,Biguaçu,1,3893,4022,15.348,1
+Via Expressa,Florianópolis,Jurerê,Florianópolis,0,3880,4016,21.513,1
+Canasvieiras,Florianópolis,Lagoa da Conceição,Florianópolis,0,3891,4004,20.039,1
+São José Centro,São José,Norte da Ilha,Florianópolis,1,3843,3961,21.984,1
+Jurerê,Florianópolis,Biguaçu,Biguaçu,1,3844,3956,16.47,1
+Via Expressa,Florianópolis,UFSC,Florianópolis,0,3790,3944,3.916,1
+Pedra Branca,Palhoça,Corredor SC-401,Florianópolis,1,3828,3943,18.427,1
+São José Centro,São José,Lagoa da Conceição,Florianópolis,1,3808,3925,15.578,1
+Biguaçu,Biguaçu,Jurerê,Florianópolis,1,3792,3923,16.47,1
+Biguaçu,Biguaçu,UFSC,Florianópolis,1,3804,3923,15.348,1
+Aeroporto,Florianópolis,São José Centro,São José,1,3645,3767,9.666,1
+Residencial Norte,Florianópolis,São José Centro,São José,1,3577,3699,13.872,1
+Aeroporto,Florianópolis,Canasvieiras,Florianópolis,0,3568,3689,28.281,1
+São José Centro,São José,Aeroporto,Florianópolis,1,3526,3649,9.666,1
+Residencial Norte,Florianópolis,Canasvieiras,Florianópolis,0,3515,3638,13.342,1
+Canasvieiras,Florianópolis,Aeroporto,Florianópolis,0,3412,3539,28.281,1
+São José Centro,São José,Residencial Norte,Florianópolis,1,3399,3528,13.872,1
+Kobrasol,São José,Pedra Branca,Palhoça,1,3432,3521,6.788,1
+Canasvieiras,Florianópolis,Residencial Norte,Florianópolis,0,3331,3444,13.342,1
+Pedra Branca,Palhoça,Kobrasol,São José,1,3284,3385,6.788,1
+Campeche,Florianópolis,Pedra Branca,Palhoça,1,3172,3289,21.569,1
+Trindade,Florianópolis,Pedra Branca,Palhoça,1,3162,3261,15.793,1
+Via Expressa,Florianópolis,Biguaçu,Biguaçu,1,3181,3258,15.743,1
+Biguaçu,Biguaçu,Via Expressa,Florianópolis,1,3139,3236,15.743,1
+Jurerê,Florianópolis,Canasvieiras,Florianópolis,0,2976,3065,3.398,1
+UFSC,Florianópolis,São José Centro,São José,1,2966,3047,6.857,1
+Pedra Branca,Palhoça,Trindade,Florianópolis,1,2981,3039,15.793,1
+Pedra Branca,Palhoça,Campeche,Florianópolis,1,2928,3016,21.569,1
+Canasvieiras,Florianópolis,UFSC,Florianópolis,0,2906,3013,20.679,1
+Jurerê,Florianópolis,São José Centro,São José,1,2924,2999,22.197,1
+UFSC,Florianópolis,Canasvieiras,Florianópolis,0,2897,2980,20.679,1
+Canasvieiras,Florianópolis,Jurerê,Florianópolis,0,2875,2962,3.398,1
+Roçado,São José,Pedra Branca,Palhoça,1,2846,2939,,0
+São José Centro,São José,UFSC,Florianópolis,1,2859,2934,6.857,1
+Lagoa da Conceição,Florianópolis,Pedra Branca,Palhoça,1,2848,2924,22.77,1
+São José Centro,São José,Jurerê,Florianópolis,1,2856,2918,22.197,1
+Ingleses,Florianópolis,Pedra Branca,Palhoça,1,2736,2810,35.951,1
+Pedra Branca,Palhoça,Norte da Ilha,Florianópolis,1,2710,2783,28.631,1
+Pedra Branca,Palhoça,Roçado,São José,1,2652,2732,,0
+Norte da Ilha,Florianópolis,Pedra Branca,Palhoça,1,2635,2708,28.631,1
+Pedra Branca,Palhoça,Ingleses,Florianópolis,1,2627,2693,35.951,1
+Beira-Mar,Florianópolis,Coqueiros,Florianópolis,0,2614,2690,2.631,1
+Estreito/Capoeiras,Florianópolis,Coqueiros,Florianópolis,0,2582,2662,1.622,1
+Pedra Branca,Palhoça,Lagoa da Conceição,Florianópolis,1,2590,2662,22.77,1
+Estreito/Capoeiras,Florianópolis,Barreiros,São José,1,2574,2647,9.01,1
+Estreito/Capoeiras,Florianópolis,Centro,Florianópolis,0,2574,2636,3.762,1
+Beira-Mar,Florianópolis,Barreiros,São José,1,2535,2633,11.463,1
+Beira-Mar,Florianópolis,Centro,Florianópolis,0,2550,2629,0.179,1
+Estreito/Capoeiras,Florianópolis,Palhoça Centro,Palhoça,1,2555,2611,10.503,1
+Beira-Mar,Florianópolis,Palhoça Centro,Palhoça,1,2523,2563,13.225,1
+Residencial Norte,Florianópolis,Pedra Branca,Palhoça,1,2401,2465,20.877,1
+Biguaçu,Biguaçu,São José Centro,São José,1,2401,2465,13.297,1
+São José Centro,São José,Biguaçu,Biguaçu,1,2399,2461,13.297,1
+Via Expressa,Florianópolis,Canasvieiras,Florianópolis,0,2388,2450,24.245,1
+Canasvieiras,Florianópolis,Via Expressa,Florianópolis,0,2380,2440,24.245,1
+Aeroporto,Florianópolis,Pedra Branca,Palhoça,1,2380,2439,14.948,1
+Biguaçu,Biguaçu,Canasvieiras,Florianópolis,1,2366,2427,19.844,1
+Via Expressa,Florianópolis,São José Centro,São José,1,2346,2412,3.906,1
+São José Centro,São José,Via Expressa,Florianópolis,1,2342,2407,3.906,1
+Pedra Branca,Palhoça,Aeroporto,Florianópolis,1,2341,2392,14.948,1
+Pedra Branca,Palhoça,Residencial Norte,Florianópolis,1,2306,2366,20.877,1
+Canasvieiras,Florianópolis,Biguaçu,Biguaçu,1,2297,2358,19.844,1
+Centro,Florianópolis,Beira-Mar,Florianópolis,0,2272,2347,0.179,1
+Barreiros,São José,Beira-Mar,Florianópolis,1,2269,2329,11.463,1
+Palhoça Centro,Palhoça,Estreito/Capoeiras,Florianópolis,1,2263,2328,10.503,1
+Centro,Florianópolis,Estreito/Capoeiras,Florianópolis,0,2277,2326,3.762,1
+Corredor SC-401,Florianópolis,Centro,Florianópolis,0,2237,2280,5.078,1
+Coqueiros,Florianópolis,Estreito/Capoeiras,Florianópolis,0,2197,2257,1.622,1
+Corredor SC-401,Florianópolis,Coqueiros,Florianópolis,0,2190,2247,5.679,1
+Corredor SC-401,Florianópolis,Palhoça Centro,Palhoça,1,2176,2233,17.711,1
+Coqueiros,Florianópolis,Beira-Mar,Florianópolis,0,2175,2220,2.631,1
+Corredor SC-401,Florianópolis,Barreiros,São José,1,2148,2198,16.079,1
+Palhoça Centro,Palhoça,Beira-Mar,Florianópolis,1,2133,2191,13.225,1
+Barreiros,São José,Estreito/Capoeiras,Florianópolis,1,2128,2188,9.01,1
+Jurerê,Florianópolis,Pedra Branca,Palhoça,1,2064,2107,27.823,1
+Pedra Branca,Palhoça,UFSC,Florianópolis,1,2038,2090,14.144,1
+UFSC,Florianópolis,Pedra Branca,Palhoça,1,2038,2081,14.144,1
+Barreiros,São José,Corredor SC-401,Florianópolis,1,1948,1995,16.079,1
+Pedra Branca,Palhoça,Jurerê,Florianópolis,1,1937,1983,27.823,1
+Coqueiros,Florianópolis,Corredor SC-401,Florianópolis,0,1923,1974,5.679,1
+Centro,Florianópolis,Corredor SC-401,Florianópolis,0,1884,1932,5.078,1
+Palhoça Centro,Palhoça,Corredor SC-401,Florianópolis,1,1862,1908,17.711,1
+Canasvieiras,Florianópolis,São José Centro,São José,1,1861,1905,25.223,1
+Kobrasol,São José,Palhoça Centro,Palhoça,1,1841,1884,6.815,1
+Kobrasol,São José,Centro,Florianópolis,1,1840,1876,8.064,1
+Kobrasol,São José,Coqueiros,Florianópolis,1,1796,1841,6.087,1
+Kobrasol,São José,Barreiros,São José,0,1781,1821,5.899,1
+São José Centro,São José,Canasvieiras,Florianópolis,1,1775,1819,25.223,1
+Coqueiros,Florianópolis,Kobrasol,São José,1,1679,1716,6.087,1
+Via Expressa,Florianópolis,Pedra Branca,Palhoça,1,1677,1703,10.852,1
+Barreiros,São José,Kobrasol,São José,0,1685,1702,5.899,1
+Pedra Branca,Palhoça,Via Expressa,Florianópolis,1,1653,1692,10.852,1
+Pedra Branca,Palhoça,Biguaçu,Biguaçu,1,1660,1692,14.861,1
+Centro,Florianópolis,Kobrasol,São José,1,1640,1680,8.064,1
+Campeche,Florianópolis,Centro,Florianópolis,0,1639,1679,11.415,1
+Biguaçu,Biguaçu,Pedra Branca,Palhoça,1,1634,1668,14.861,1
+Trindade,Florianópolis,Barreiros,São José,1,1644,1667,12.609,1
+Trindade,Florianópolis,Coqueiros,Florianópolis,0,1627,1663,4.305,1
+Campeche,Florianópolis,Coqueiros,Florianópolis,0,1607,1649,14.048,1
+Campeche,Florianópolis,Barreiros,São José,1,1611,1648,17.189,1
+Palhoça Centro,Palhoça,Kobrasol,São José,1,1608,1640,6.815,1
+Trindade,Florianópolis,Palhoça Centro,Palhoça,1,1601,1636,14.446,1
+Campeche,Florianópolis,Palhoça Centro,Palhoça,1,1601,1635,19.113,1
+Trindade,Florianópolis,Centro,Florianópolis,0,1602,1628,1.66,1
+Coqueiros,Florianópolis,Trindade,Florianópolis,0,1581,1611,4.305,1
+Coqueiros,Florianópolis,Campeche,Florianópolis,0,1561,1587,14.048,1
+Roçado,São José,Palhoça Centro,Palhoça,1,1559,1584,,0
+Palhoça Centro,Palhoça,Trindade,Florianópolis,1,1521,1566,14.446,1
+Barreiros,São José,Campeche,Florianópolis,1,1517,1548,17.189,1
+Palhoça Centro,Palhoça,Campeche,Florianópolis,1,1506,1545,19.113,1
+Centro,Florianópolis,Trindade,Florianópolis,0,1494,1536,1.66,1
+Roçado,São José,Coqueiros,Florianópolis,1,1477,1519,,0
+Barreiros,São José,Trindade,Florianópolis,1,1490,1516,12.609,1
+Ingleses,Florianópolis,Barreiros,São José,1,1489,1512,34.313,1
+Lagoa da Conceição,Florianópolis,Centro,Florianópolis,0,1482,1508,8.737,1
+Norte da Ilha,Florianópolis,Coqueiros,Florianópolis,0,1461,1492,16.39,1
+Centro,Florianópolis,Campeche,Florianópolis,0,1457,1489,11.415,1
+Lagoa da Conceição,Florianópolis,Palhoça Centro,Palhoça,1,1449,1474,21.162,1
+Roçado,São José,Centro,Florianópolis,1,1442,1468,,0
+Ingleses,Florianópolis,Coqueiros,Florianópolis,0,1425,1467,23.771,1
+Roçado,São José,Barreiros,São José,0,1427,1458,,0
+Norte da Ilha,Florianópolis,Palhoça Centro,Palhoça,1,1441,1458,28.406,1
+Norte da Ilha,Florianópolis,Barreiros,São José,1,1413,1446,26.931,1
+Lagoa da Conceição,Florianópolis,Coqueiros,Florianópolis,0,1407,1434,11.138,1
+Norte da Ilha,Florianópolis,Centro,Florianópolis,0,1408,1426,16.217,1
+Lagoa da Conceição,Florianópolis,Barreiros,São José,1,1376,1414,19.24,1
+Barreiros,São José,Ingleses,Florianópolis,1,1384,1410,34.313,1
+Palhoça Centro,Palhoça,Roçado,São José,1,1373,1398,,0
+Barreiros,São José,Norte da Ilha,Florianópolis,1,1364,1392,26.931,1
+Ingleses,Florianópolis,Palhoça Centro,Palhoça,1,1368,1392,35.783,1
+Palhoça Centro,Palhoça,Ingleses,Florianópolis,1,1363,1387,35.783,1
+Coqueiros,Florianópolis,Norte da Ilha,Florianópolis,0,1366,1387,16.39,1
+Barreiros,São José,Lagoa da Conceição,Florianópolis,1,1359,1382,19.24,1
+Coqueiros,Florianópolis,Ingleses,Florianópolis,0,1338,1377,23.771,1
+Centro,Florianópolis,Roçado,São José,1,1335,1368,,0
+Coqueiros,Florianópolis,Roçado,São José,1,1333,1357,,0
+Palhoça Centro,Palhoça,Norte da Ilha,Florianópolis,1,1342,1354,28.406,1
+Centro,Florianópolis,Ingleses,Florianópolis,0,1324,1347,23.51,1
+Coqueiros,Florianópolis,Lagoa da Conceição,Florianópolis,0,1322,1344,11.138,1
+Ingleses,Florianópolis,Centro,Florianópolis,0,1322,1342,23.51,1
+Centro,Florianópolis,Norte da Ilha,Florianópolis,0,1304,1330,16.217,1
+Centro,Florianópolis,Lagoa da Conceição,Florianópolis,0,1293,1319,8.737,1
+Aeroporto,Florianópolis,Coqueiros,Florianópolis,0,1287,1310,10.044,1
+Palhoça Centro,Palhoça,Lagoa da Conceição,Florianópolis,1,1288,1308,21.162,1
+Residencial Norte,Florianópolis,Palhoça Centro,Palhoça,1,1278,1307,20.294,1
+Barreiros,São José,Roçado,São José,0,1272,1300,,0
+São José Centro,São José,Pedra Branca,Palhoça,1,1252,1280,7.287,1
+Residencial Norte,Florianópolis,Coqueiros,Florianópolis,0,1261,1279,8.21,1
+Palhoça Centro,Palhoça,Residencial Norte,Florianópolis,1,1250,1276,20.294,1
+Coqueiros,Florianópolis,Residencial Norte,Florianópolis,0,1229,1259,8.21,1
+Residencial Norte,Florianópolis,Centro,Florianópolis,0,1245,1255,7.744,1
+Aeroporto,Florianópolis,Palhoça Centro,Palhoça,1,1228,1254,12.429,1
+Coqueiros,Florianópolis,Aeroporto,Florianópolis,0,1229,1253,10.044,1
+Aeroporto,Florianópolis,Centro,Florianópolis,0,1215,1252,8.118,1
+Pedra Branca,Palhoça,Canasvieiras,Florianópolis,1,1227,1244,31.068,1
+Residencial Norte,Florianópolis,Barreiros,São José,1,1217,1239,18.7,1
+Canasvieiras,Florianópolis,Pedra Branca,Palhoça,1,1221,1236,31.068,1
+Pedra Branca,Palhoça,São José Centro,São José,1,1193,1226,7.287,1
+Barreiros,São José,Aeroporto,Florianópolis,1,1206,1223,10.518,1
+Centro,Florianópolis,Aeroporto,Florianópolis,0,1187,1217,8.118,1
+Aeroporto,Florianópolis,Barreiros,São José,1,1186,1215,10.518,1
+Barreiros,São José,Residencial Norte,Florianópolis,1,1188,1204,18.7,1
+Palhoça Centro,Palhoça,Aeroporto,Florianópolis,1,1178,1202,12.429,1
+Centro,Florianópolis,Residencial Norte,Florianópolis,0,1140,1151,7.744,1
+Jurerê,Florianópolis,Barreiros,São José,1,1075,1103,27.172,1
+UFSC,Florianópolis,Barreiros,São José,1,1065,1087,11.21,1
+UFSC,Florianópolis,Palhoça Centro,Palhoça,1,1047,1065,12.976,1
+Jurerê,Florianópolis,Centro,Florianópolis,0,1047,1062,18.093,1
+UFSC,Florianópolis,Coqueiros,Florianópolis,0,1037,1062,2.575,1
+UFSC,Florianópolis,Centro,Florianópolis,0,1039,1061,0.178,1
+Jurerê,Florianópolis,Coqueiros,Florianópolis,0,1016,1042,17.233,1
+Jurerê,Florianópolis,Palhoça Centro,Palhoça,1,1017,1033,28.294,1
+Palhoça Centro,Palhoça,UFSC,Florianópolis,1,1009,1026,12.976,1
+Coqueiros,Florianópolis,UFSC,Florianópolis,0,1004,1012,2.575,1
+Coqueiros,Florianópolis,Jurerê,Florianópolis,0,992,1008,17.233,1
+Palhoça Centro,Palhoça,Jurerê,Florianópolis,1,981,1007,28.294,1
+Barreiros,São José,UFSC,Florianópolis,1,982,998,11.21,1
+Centro,Florianópolis,Jurerê,Florianópolis,0,947,961,18.093,1
+Centro,Florianópolis,UFSC,Florianópolis,0,937,953,0.178,1
+Barreiros,São José,Jurerê,Florianópolis,1,929,949,27.172,1
+Via Expressa,Florianópolis,Centro,Florianópolis,0,870,893,4.045,1
+Via Expressa,Florianópolis,Barreiros,São José,1,868,878,7.435,1
+Biguaçu,Biguaçu,Centro,Florianópolis,1,855,870,15.476,1
+Biguaçu,Biguaçu,Palhoça Centro,Palhoça,1,852,867,16.745,1
+Via Expressa,Florianópolis,Coqueiros,Florianópolis,0,839,844,4.339,1
+Barreiros,São José,Biguaçu,Biguaçu,1,822,843,16.687,1
+Palhoça Centro,Palhoça,Via Expressa,Florianópolis,1,818,838,9.292,1
+Centro,Florianópolis,Via Expressa,Florianópolis,0,815,835,4.045,1
+Via Expressa,Florianópolis,Palhoça Centro,Palhoça,1,808,828,9.292,1
+Palhoça Centro,Palhoça,Biguaçu,Biguaçu,1,802,825,16.745,1
+Biguaçu,Biguaçu,Coqueiros,Florianópolis,1,806,821,12.799,1
+Centro,Florianópolis,Biguaçu,Biguaçu,1,801,817,15.476,1
+Coqueiros,Florianópolis,Via Expressa,Florianópolis,0,803,817,4.339,1
+Barreiros,São José,Via Expressa,Florianópolis,1,797,810,7.435,1
+Biguaçu,Biguaçu,Barreiros,São José,1,774,787,16.687,1
+Coqueiros,Florianópolis,Biguaçu,Biguaçu,1,744,752,12.799,1
+São José Centro,São José,Centro,Florianópolis,1,676,682,7.028,1
+Canasvieiras,Florianópolis,Centro,Florianópolis,0,659,672,20.622,1
+São José Centro,São José,Barreiros,São José,0,657,664,5.008,1
+Canasvieiras,Florianópolis,Palhoça Centro,Palhoça,1,647,664,31.421,1
+Barreiros,São José,Canasvieiras,Florianópolis,1,650,662,30.223,1
+São José Centro,São José,Coqueiros,Florianópolis,1,650,660,5.663,1
+Palhoça Centro,Palhoça,São José Centro,São José,1,645,656,6.434,1
+Centro,Florianópolis,Canasvieiras,Florianópolis,0,607,634,20.622,1
+Centro,Florianópolis,São José Centro,São José,1,618,633,7.028,1
+Canasvieiras,Florianópolis,Barreiros,São José,1,630,632,30.223,1
+São José Centro,São José,Palhoça Centro,Palhoça,1,611,623,6.434,1
+Coqueiros,Florianópolis,Canasvieiras,Florianópolis,0,603,618,20.051,1
+Palhoça Centro,Palhoça,Canasvieiras,Florianópolis,1,606,618,31.421,1
+Canasvieiras,Florianópolis,Coqueiros,Florianópolis,0,601,615,20.051,1
+Coqueiros,Florianópolis,São José Centro,São José,1,585,592,5.663,1
+Barreiros,São José,São José Centro,São José,0,550,561,5.008,1
+Pedra Branca,Palhoça,Coqueiros,Florianópolis,1,461,461,12.755,1
+Coqueiros,Florianópolis,Pedra Branca,Palhoça,1,442,445,12.755,1
+Barreiros,São José,Pedra Branca,Palhoça,1,428,433,4.525,1
+Pedra Branca,Palhoça,Barreiros,São José,1,419,425,4.525,1
+Centro,Florianópolis,Pedra Branca,Palhoça,1,418,423,14.314,1
+Pedra Branca,Palhoça,Centro,Florianópolis,1,418,423,14.314,1
+Pedra Branca,Palhoça,Palhoça Centro,Palhoça,0,412,417,2.971,1
+Palhoça Centro,Palhoça,Pedra Branca,Palhoça,0,399,411,2.971,1
+Centro,Florianópolis,Coqueiros,Florianópolis,0,242,245,2.72,1
+Coqueiros,Florianópolis,Palhoça Centro,Palhoça,1,234,237,12.089,1
+Coqueiros,Florianópolis,Barreiros,São José,1,232,233,10.545,1
+Palhoça Centro,Palhoça,Centro,Florianópolis,1,231,232,13.133,1
+Barreiros,São José,Coqueiros,Florianópolis,1,217,217,10.545,1
+Palhoça Centro,Palhoça,Barreiros,São José,1,212,217,1.97,1
+Palhoça Centro,Palhoça,Coqueiros,Florianópolis,1,212,215,12.089,1
+Centro,Florianópolis,Palhoça Centro,Palhoça,1,212,213,13.133,1
+Barreiros,São José,Palhoça Centro,Palhoça,1,208,209,1.97,1
+Coqueiros,Florianópolis,Centro,Florianópolis,0,200,203,2.72,1
+Barreiros,São José,Centro,Florianópolis,1,195,198,11.361,1
+Centro,Florianópolis,Barreiros,São José,1,185,187,11.361,1

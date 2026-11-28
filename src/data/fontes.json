@@ -1,0 +1,142 @@
+{
+  "pacote": {
+    "arquivo": "dados_tratados_app_bit.zip",
+    "tamanhoBytes": 13864
+  },
+  "formato": "CSV em UTF-8, separador vírgula e decimal com ponto",
+  "arquivos": [
+    {
+      "arquivo": "talentos_por_regiao.csv",
+      "linhas": 27,
+      "colunas": [
+        "regiao_id",
+        "regiao",
+        "municipio",
+        "lat",
+        "lon",
+        "talentos",
+        "pct_talentos",
+        "pct_renda_cd",
+        "dist_media_trajeto_km",
+        "coordenada_aproximada"
+      ],
+      "titulo": "Talentos por região",
+      "descricao": "Quantidade de talentos, participação das classes C e D e distância média do trajeto em cada uma das 27 regiões.",
+      "origem": "Hackathon",
+      "tamanhoBytes": 2320
+    },
+    {
+      "arquivo": "talentos_por_municipio.csv",
+      "linhas": 7,
+      "colunas": [
+        "municipio",
+        "codigo_ibge",
+        "talentos",
+        "pct_talentos",
+        "populacao_censo2022",
+        "pct_populacao",
+        "razao_representatividade",
+        "cobertura_pct",
+        "pct_negros_censo2022"
+      ],
+      "titulo": "Talentos por município x Censo 2022",
+      "descricao": "Comparação entre a amostra de talentos e a população de cada município, com a razão de representatividade.",
+      "origem": "Hackathon + IBGE",
+      "tamanhoBytes": 561
+    },
+    {
+      "arquivo": "perfil_talentos.csv",
+      "linhas": 14,
+      "colunas": [
+        "dimensao",
+        "categoria",
+        "talentos",
+        "percentual",
+        "ic95_inferior",
+        "ic95_superior"
+      ],
+      "titulo": "Perfil dos talentos",
+      "descricao": "Distribuição por renda, faixa etária e mobilidade, e acesso a aparelho topo de linha com intervalo de confiança.",
+      "origem": "Hackathon",
+      "tamanhoBytes": 561
+    },
+    {
+      "arquivo": "origem_destino.csv",
+      "linhas": 506,
+      "colunas": [
+        "regiao_origem",
+        "municipio_origem",
+        "regiao_destino",
+        "municipio_destino",
+        "intermunicipal",
+        "n_usuarios",
+        "n_viagens",
+        "dist_media_km",
+        "coordenada_valida"
+      ],
+      "titulo": "Matriz origem-destino",
+      "descricao": "Viagens entre regiões com nomes legíveis e municípios completados. Pares sem coordenada ficam sem distância.",
+      "origem": "Hackathon",
+      "tamanhoBytes": 36597
+    },
+    {
+      "arquivo": "atividade_rede.csv",
+      "linhas": 60,
+      "colunas": [
+        "data",
+        "dia_semana",
+        "periodo",
+        "usuarios",
+        "sessoes"
+      ],
+      "titulo": "Atividade na rede",
+      "descricao": "Usuários e sessões somados em todas as antenas, por dia e período (março de 2026).",
+      "origem": "Hackathon",
+      "tamanhoBytes": 2305
+    },
+    {
+      "arquivo": "censo2022_grande_florianopolis.csv",
+      "linhas": 7,
+      "colunas": [
+        "codigo_ibge",
+        "municipio",
+        "populacao",
+        "homens",
+        "mulheres",
+        "branca",
+        "preta",
+        "parda",
+        "indigena",
+        "amarela"
+      ],
+      "titulo": "Censo 2022: sexo e cor ou raça",
+      "descricao": "População residente dos 7 municípios por sexo e cor ou raça (IBGE, tabelas SIDRA 4709, 9514 e 9605).",
+      "origem": "IBGE",
+      "tamanhoBytes": 559
+    },
+    {
+      "arquivo": "testes_associacao.csv",
+      "linhas": 5,
+      "colunas": [
+        "teste",
+        "qui_quadrado",
+        "graus_liberdade",
+        "v_cramer",
+        "leitura"
+      ],
+      "titulo": "Testes de associação",
+      "descricao": "Qui-quadrado e V de Cramér entre renda, idade, mobilidade, região e aparelho.",
+      "origem": "Hackathon",
+      "tamanhoBytes": 387
+    },
+    {
+      "arquivo": "relatorio_analise.md",
+      "linhas": null,
+      "colunas": [],
+      "titulo": "Relatório da análise",
+      "descricao": "Método, qualidade dos dados, resultados, estimativas e limitações.",
+      "origem": "Análise",
+      "tamanhoBytes": 6657
+    }
+  ]
+}

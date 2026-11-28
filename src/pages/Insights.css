@@ -252,7 +252,7 @@
 }
 
 .regiao-nome {
-    width: 100px;
+    width: 170px;
     font-size: 14px;
     color: #334155;
 }
@@ -272,10 +272,107 @@
 }
 
 .regiao-valor {
-    width: 40px;
+    width: 52px;
+    white-space: nowrap;
     text-align: right;
     font-size: 14px;
     color: #64748B;
+}
+
+/* Notas e tabela de rotas */
+
+.meta-nota {
+    margin: 16px 0 0;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #64748b;
+}
+
+.tabela-rotas {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+    font-size: 14px;
+    color: #334155;
+}
+
+.tabela-rotas th {
+    text-align: left;
+    font-size: 12px;
+    font-weight: 600;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+    padding: 6px 4px;
+    border-bottom: 1px solid #E5E7EB;
+}
+
+.tabela-rotas td {
+    padding: 8px 4px;
+    border-bottom: 1px solid #F1F5F9;
+}
+
+.tabela-rotas th:not(:first-child),
+.tabela-rotas td:not(:first-child) {
+    text-align: right;
+    white-space: nowrap;
+    font-variant-numeric: tabular-nums;
+}
+
+/* Marcador do peso do município na população (Censo) */
+
+.regiao-barra {
+    position: relative;
+}
+
+.regiao-marcador {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    margin-left: -1.5px;
+    background-color: #FCBB1A;
+    border-radius: 2px;
+    box-shadow: 0 0 0 1px #ffffff;
+}
+
+.legenda-marcador {
+    display: inline-block;
+    width: 3px;
+    height: 12px;
+    margin-right: 4px;
+    vertical-align: -1px;
+    background-color: #FCBB1A;
+    border-radius: 2px;
+}
+
+/* Etiqueta do tipo de insight */
+
+.insight-tipo {
+    display: inline-block;
+    padding: 1px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    vertical-align: 1px;
+    background-color: #E2E8F0;
+    color: #334155;
+}
+
+.tipo-censo {
+    background-color: #DBEAFE;
+    color: #001F5B;
+}
+
+.tipo-estimativa {
+    background-color: #FEF3C7;
+    color: #78350F;
+}
+
+.tipo-observado {
+    background-color: #E7EFD0;
+    color: #3F4C00;
 }
 
 /*RESPONSIVIDADE*/
@@ -384,12 +481,12 @@
     }
 
     .regiao-nome {
-        width: 70px;
+        width: 96px;
         font-size: 12px;
     }
 
     .regiao-valor {
-        width: 30px;
+        width: 44px;
         font-size: 12px;
     }
 
