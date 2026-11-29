@@ -141,7 +141,7 @@ Motor de Matching e Insights
 
 ### Frontend
 
-[App BiT](https://app-bit-hack.vercel.app)
+[App BiT](https://black-in-tech.vercel.app)
 
 ### Backend
 
