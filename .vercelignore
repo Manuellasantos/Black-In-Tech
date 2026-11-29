@@ -1,0 +1,9 @@
+# A Vercel publica só o front-end (Vite).
+# O backend FastAPI roda no Render, então os arquivos de Python ficam de fora;
+# sem isso a Vercel tenta instalar o requirements.txt e o build falha.
+requirements.txt
+backend/
+scripts/
+dados_externos/
+SVG/
+cypress/
